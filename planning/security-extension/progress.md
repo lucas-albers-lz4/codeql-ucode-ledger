@@ -42,3 +42,18 @@
   Receipt archived evidence/routing-remeasure-20261125/; posted to codeql-ucode#154
   (comment 7151772428). Gap refined to partial/query-dependent routing, not blanket
   extraction failure. No gate lift / path_found.
+
+## Log
+
+- 2026-11-28: Phase 1 bridge lane completed (CONDITIONAL, honest): branch
+  `markup-bridge-phase1-182` @ `67d7e3a` pushed to codeql-ucode (18 witnesses,
+  pack pristine). Gate lane dispatched for: nested-sanitizer under-attribution fix
+  + witness (review finding), doc hygiene, run-tests.sh, baseline check of the
+  pre-existing markup-association failure, final ci-ql-smoke. Remaining beyond the
+  branch (also in work/phase1-20261128/evidence/RESUME.md addendum): principal PR
+  open+merge on approval; #181 item 4 (general standing unmodeled-kind diagnostic,
+  not discharged by the markup-specific bridge queries); #182 Phase 2 (re-discharge
+  052/056) and Phase 3 (per-package corpus) after merge. Restart audit: nothing lost
+  — earlier lane died pre-work on a host-runtime break (stale user-scoped
+  hermes-gateway after the webui update; fixed via `systemctl --user restart
+  hermes-gateway`, captured in skill).
