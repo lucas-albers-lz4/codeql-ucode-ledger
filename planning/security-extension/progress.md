@@ -57,3 +57,8 @@
   — earlier lane died pre-work on a host-runtime break (stale user-scoped
   hermes-gateway after the webui update; fixed via `systemctl --user restart
   hermes-gateway`, captured in skill).
+- 2026-11-29: #182 Phase 1 rebased onto main@0984570 (absorbed parallel #179
+  template-arg identity nodes + #186 testing-only pilot; zero conflicts), smoke +
+  TemplateNoValueFlow invariant re-verified green post-rebase; PR #189 opened at
+  head 5283992; #181 status/caveat comment 7251256184; CI watcher armed. Merge
+  awaits green + user approval.
