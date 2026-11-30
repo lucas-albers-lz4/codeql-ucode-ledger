@@ -62,3 +62,10 @@
   TemplateNoValueFlow invariant re-verified green post-rebase; PR #189 opened at
   head 5283992; #181 status/caveat comment 7251256184; CI watcher armed. Merge
   awaits green + user approval.
+- 2026-11-30: PR #189 MERGED (`9f486b4`) — #182 Phase 1 landed (rebased onto
+  b38a7dd post smoke-cutover; bridge smoke registered in ci-smoke-inventory,
+  guard counts 69; CI 8/8 green; local 38/38 + witness PASS). #181 CLOSED
+  (comment 7266486591): item 1 = audit passes 1-3, items 2-3 = #189, item 4 =
+  upstream #193 AnalysisKindInventory (all 29 kinds verified covered). Next:
+  Phase 2 re-discharge of claims 052/056 against the merged bridge, then Phase 3
+  per-package .ut sweep.
