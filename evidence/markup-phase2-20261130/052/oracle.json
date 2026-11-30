@@ -1,0 +1,428 @@
+{
+ "summary": {
+  "pins": {
+   "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+   "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f",
+   "extractor_binary_sha256_prefix": "8204f818",
+   "pack_dbscheme_sha256_prefix": "a32b8f63"
+  },
+  "sanitizer_label_counts": {
+   "partial-entityencode": 5,
+   "attribute-safe-barrier": 22,
+   "striptags-not-barrier": 8
+  },
+  "sanitizer_rows_verified": "35/35",
+  "all_barrier_rows_carry_true_arg": true,
+  "expression_tags_ut_total": 357,
+  "raw_strength_tags_derived": 322,
+  "entityencode_refs_remeasured": 28,
+  "entityencode_outermost_tag_calls": 27,
+  "entityencode_untagged_occurrences": [
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+    "line": 86,
+    "line_text": "{% const fs_page = entityencode(join('-', length(ctx.path) ? ctx.path : ctx.request_path), true) %}"
+   }
+  ],
+  "baseline_160_context": {
+   "substitutions": 274,
+   "entityencode_refs": 28,
+   "note": "entityencode side matches (28=28); substitution side remeasures 357 (analyzer=source), 274 not reproduced under ExpressionTag semantics"
+  },
+  "sink_rows": 0,
+  "exec_rows": 0,
+  "inconclusive_rows_verified": 4,
+  "template_load_rows_verified": 2,
+  "near_miss_duser_barrier_rows": [
+   {
+    "file": "modules/luci-base/ucode/template/sysauth.ut",
+    "line": 25,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" value=\"{{ entityencode(duser, true) }}\" />"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut",
+    "line": 15,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input name=\"luci_username\" id=\"luci_username\" type=\"text\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 104,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" id=\"luci_username\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\" />"
+   }
+  ],
+  "dispatcher_scope_bytes": {
+   "948": "\t\t\t\t\tlet scope = { duser: 'root', fuser: user };",
+   "953": "\t\t\t\t\t\t\treturn runtime.render(theme_sysauth, scope);",
+   "960": "\t\t\t\t\treturn runtime.render('sysauth', scope);"
+  },
+  "runtime_path_construction_bytes": {
+   "119": "\t\tlet ucode_path = `${template_directory}/${path}.ut`;",
+   "note": "runtime appends .ut + prefixes template_directory; bridge matches literal paths as written (MarkupBridge.qll:106-114, 278-286) => extensionless real paths resolve to no root"
+  }
+ },
+ "rows": {
+  "sanitizer_rows": [
+   {
+    "file": "applications/luci-app-commands/ucode/template/commands.ut",
+    "line": 124,
+    "label": "partial-entityencode",
+    "verified": true,
+    "root_name": "FULL_REQUEST_URI",
+    "line_text": "<form method=\"get\" action=\"{{ entityencode(FULL_REQUEST_URI) }}\">"
+   },
+   {
+    "file": "applications/luci-app-commands/ucode/template/commands.ut",
+    "line": 142,
+    "label": "partial-entityencode",
+    "verified": true,
+    "root_name": "command",
+    "line_text": "<h3>{{ entityencode(command.name) }}</h3>"
+   },
+   {
+    "file": "applications/luci-app-commands/ucode/template/commands.ut",
+    "line": 143,
+    "label": "partial-entityencode",
+    "verified": true,
+    "root_name": "command",
+    "line_text": "<p>{{ _('Command:') }} <code>{{ entityencode(command.command) }}</code></p>"
+   },
+   {
+    "file": "applications/luci-app-commands/ucode/template/commands_public.ut",
+    "line": 40,
+    "label": "partial-entityencode",
+    "verified": true,
+    "root_name": "stdout",
+    "line_text": "<pre>{{ entityencode(stdout) }}</pre>"
+   },
+   {
+    "file": "applications/luci-app-commands/ucode/template/commands_public.ut",
+    "line": 45,
+    "label": "partial-entityencode",
+    "verified": true,
+    "root_name": "stderr",
+    "line_text": "<pre>{{ entityencode(stderr) }}</pre>"
+   },
+   {
+    "file": "modules/luci-base/ucode/template/sysauth.ut",
+    "line": 25,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" value=\"{{ entityencode(duser, true) }}\" />"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/footer.ut",
+    "line": 9,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "<a href=\"{{ entityencode(version.disturl ?? '#', true) }}\" target=\"_blank\" rel=\"noreferrer\">"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+    "line": 21,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<title>{{ striptags(`${boardinfo.hostname ?? '?'}${dispatched?.title ? ` | ${_(dispatched.title)}` : ''}`) }}</title>"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+    "line": 48,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<body class=\"lang_{{ dispatcher.lang }} {{ entityencode(striptags(node?.title ?? ''), true) }}\" data-page=\"{{ entityencode(join('-', ctx.request_path), true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+    "line": 48,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<body class=\"lang_{{ dispatcher.lang }} {{ entityencode(striptags(node?.title ?? ''), true) }}\" data-page=\"{{ entityencode(join('-', ctx.request_path), true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+    "line": 51,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "boardinfo",
+    "line_text": "<a class=\"brand\" href=\"/\">{{ striptags(boardinfo.hostname ?? '?') }}</a>"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut",
+    "line": 15,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input name=\"luci_username\" id=\"luci_username\" type=\"text\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 20,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "{{ entityencode(version.luciname, true) }} ({{ entityencode(version.luciversion, true) }})</a>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 20,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "{{ entityencode(version.luciname, true) }} ({{ entityencode(version.luciversion, true) }})</a>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 22,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "<a href=\"{{ entityencode(version.disturl ?? '#', true) }}\" target=\"_blank\" rel=\"noreferrer\">"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 23,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "{{ entityencode(version.distname, true) }} {{ entityencode(version.distversion, true) }} ({{ entityencode(version.distrevision, true) }})</a>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 23,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "{{ entityencode(version.distname, true) }} {{ entityencode(version.distversion, true) }} ({{ entityencode(version.distrevision, true) }})</a>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "line": 23,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "version",
+    "line_text": "{{ entityencode(version.distname, true) }} {{ entityencode(version.distversion, true) }} ({{ entityencode(version.distrevision, true) }})</a>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+    "line": 198,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<h1 class=\"fs-title-main\">{{ entityencode(striptags(dispatched?.title ? _(dispatched.title) : (boardinfo.hostname ?? 'OpenWrt')), true) }}</h1>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/brand.ut",
+    "line": 13,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<span class=\"fs-wordmark\">{{ entityencode(striptags(boardinfo.hostname ?? 'OpenWrt'), true) }}</span>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/head.ut",
+    "line": 141,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<title>{{ entityencode(striptags(`${boardinfo.hostname ?? 'OpenWrt'}${dispatched?.title ? ` | ${_(dispatched.title)}` : ''}`), true) }}</title>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 51,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<p class=\"fs-login-host\">{{ entityencode(striptags(boardinfo.hostname ?? 'OpenWrt'), true) }}</p>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 83,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "auth_message",
+    "line_text": "<p>{{ entityencode(auth_message, true) }}</p>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 104,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" id=\"luci_username\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\" />"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 129,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "field",
+    "line_text": "<label class=\"cbi-value-title\" for=\"{{ entityencode(field.name, true) }}\">{{ _(field.label ?? field.name) }}</label>"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 134,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "field",
+    "line_text": "id=\"{{ entityencode(field.name, true) }}\""
+   },
+   {
+    "file": "themes/luci-theme-material/ucode/template/themes/material/header.ut",
+    "line": 42,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<title>{{ striptags(`${boardinfo.hostname ?? '?'}${dispatched?.title ? ` | ${_(dispatched.title)}` : ''}`) }}</title>"
+   },
+   {
+    "file": "themes/luci-theme-material/ucode/template/themes/material/header.ut",
+    "line": 47,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "join",
+    "line_text": "<body class=\"lang_{{ dispatcher.lang }} {{ ctx.authsession ? 'logged-in' : '' }} {{ length(ctx.path) ? `node-${join('-', ctx.path)}` : 'node-main-login' }}\" data-page=\"{{ entityencode(join('-', ctx.pa"
+   },
+   {
+    "file": "themes/luci-theme-material/ucode/template/themes/material/header.ut",
+    "line": 53,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<a class=\"brand\" href=\"#\">{{ striptags(`${boardinfo.hostname ?? '?'}`) }}</a>"
+   },
+   {
+    "file": "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut",
+    "line": 31,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<title>{{ striptags(`${boardinfo.hostname ?? '?'}${dispatched?.title ? ` | ${_(dispatched.title)}` : ''}`) }}</title>"
+   },
+   {
+    "file": "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut",
+    "line": 33,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "join",
+    "line_text": "<body class=\"lang_{{ dispatcher.lang }}\" data-page=\"{{ entityencode(join('-', ctx.request_path), true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut",
+    "line": 44,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "boardinfo",
+    "line_text": "{{ striptags(boardinfo.hostname ?? '?') }} | {{ version.distversion }} |"
+   },
+   {
+    "file": "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut",
+    "line": 24,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "striptags",
+    "line_text": "<title>{{ striptags(`${boardinfo.hostname ?? '?'}${dispatched?.title ? ` | ${_(dispatched.title)}` : ''}`) }}</title>"
+   },
+   {
+    "file": "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut",
+    "line": 29,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "join",
+    "line_text": "<body class=\"lang_{{ dispatcher.lang }}\" data-page=\"{{ entityencode(join('-', ctx.request_path), true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut",
+    "line": 39,
+    "label": "striptags-not-barrier",
+    "verified": true,
+    "root_name": "boardinfo",
+    "line_text": "<span class=\"hostname\"><a href=\"/\">{{ striptags(boardinfo.hostname ?? '?') }}</a></span>"
+   }
+  ],
+  "inconclusive_rows": [
+   {
+    "kind": "inconclusive-render-path",
+    "basename_line": "runtime.uc:75",
+    "candidates": [
+     "modules/luci-base/ucode/runtime.uc"
+    ],
+    "verified": true,
+    "file": "modules/luci-base/ucode/runtime.uc",
+    "line": 75,
+    "line_text": "let tmplfunc = loadfile(path, { raw_mode: false });"
+   },
+   {
+    "kind": "inconclusive-render-path",
+    "basename_line": "runtime.uc:95",
+    "candidates": [
+     "modules/luci-base/ucode/runtime.uc"
+    ],
+    "verified": true,
+    "file": "modules/luci-base/ucode/runtime.uc",
+    "line": 95,
+    "line_text": "loadfile(ucode_path, { raw_mode: false });"
+   },
+   {
+    "kind": "inconclusive-include-path",
+    "basename_line": "footer.ut:40",
+    "candidates": [
+     "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+     "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/footer.ut",
+     "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/footer.ut",
+     "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/footer.ut",
+     "themes/luci-theme-material/ucode/template/themes/material/footer.ut",
+     "modules/luci-base/ucode/template/footer.ut"
+    ],
+    "verified": true,
+    "file": "modules/luci-base/ucode/template/footer.ut",
+    "line": 40,
+    "line_text": "{% include(`themes/${theme}/footer`) %}"
+   },
+   {
+    "kind": "inconclusive-include-path",
+    "basename_line": "header.ut:7",
+    "candidates": [
+     "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+     "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut",
+     "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+     "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut",
+     "themes/luci-theme-material/ucode/template/themes/material/header.ut",
+     "modules/luci-base/ucode/template/header.ut"
+    ],
+    "verified": true,
+    "file": "modules/luci-base/ucode/template/header.ut",
+    "line": 7,
+    "line_text": "include(`themes/${theme}/header`);"
+   }
+  ],
+  "template_load_rows": [
+   {
+    "file": "modules/luci-base/ucode/runtime.uc",
+    "line": 75,
+    "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+    "verified": true,
+    "line_text": "let tmplfunc = loadfile(path, { raw_mode: false });\n\n\t\tif (this.env.http.closed)"
+   },
+   {
+    "file": "modules/luci-base/ucode/runtime.uc",
+    "line": 95,
+    "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+    "verified": true,
+    "line_text": "loadfile(ucode_path, { raw_mode: false });\n\t\t\t}\n\t\t\tcatch (ucode_err) {"
+   }
+  ]
+ }
+}

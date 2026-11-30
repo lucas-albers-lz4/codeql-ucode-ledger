@@ -8,7 +8,8 @@ Update after every claim transition; newest entries first.
 - Program opened: 2026-11-24
 - Claims created: 035–074 (40); base commit `379b172` on main.
   035–040, 046, 048–050, 053–055, 058–060, 062–074 Demonstrated (29);
-  041–045, 047, 051, 052, 056, 057, 061 Blocked (11).
+  041–045, 047, 051, 057, 061 Blocked (9); 052, 056 Partial (2),
+  re-discharged via #182 Phase 2 (2026-11-30).
   A/B/C/D/E/F/H/G all closed — Security-40 complete (40/40 evaluated).
 - Wave 0: P1 DONE — **PASS, full-build-extraction** (probe-c/VERDICT.md):
   15/15 uhttpd .c files, 0 extractor diagnostics, semantic queries verified;
@@ -180,7 +181,7 @@ make_sign → asn1_add_obj confirmed), merged lane draft Results into claim bodi
 
 All source oracles (no CodeQL database; shell/C not extracted by the analyzer).
 No gate lifted; no runtime/exploit/vulnerability verdicts. Security-40 final:
-29 Demonstrated / 11 Blocked. The 11 Blocked are analyzer coverage gaps ticketed
+29 Demonstrated / 9 Blocked / 2 Partial. The 9 Blocked are analyzer coverage gaps ticketed
 as ucode#154/#155/#156, openwrt#151, and markup investigation ucode#160. Evidence
 local under work/security-40/ (gitignored), matching the 062–067 pattern.
 
@@ -600,3 +601,33 @@ no internal scratch paths or model refs.
 - Plan and 40 claim files written; all Proposed.
 - User direction: local CodeQL only (no CI); all lanes on the active session
   model (alibaba qwen4-max-preview), thinking level per lane.
+### 2026-11-30 — #182 Phase 2+3: claims 052/056 Blocked -> Partial (markup bridge live)
+
+- Phase 1 merged earlier (PR #189 -> `9f486b4`). Phase 2 evidence lane ran the merged m4
+  markup queries over the real pinned corpus: luci@`b2e0be4b` — 54 staged blobs, 49
+  extracted, 0 ExtractionErrors (5 extensionless rpcd blobs dropped by the shebang
+  accept-rule, probe kept). Full corpus DB recipe reused the proven
+  init/index-files/finalize + post-finalize dbscheme alignment; peak RSS 154-342 MB.
+- 052 (unescaped substitution): surface now measurable — 357 expression tags (analyzer +
+  source two-pass agree), 35 sanitizer rows byte-verified (22 attribute-safe, 5
+  partial-entityencode, 8 striptags-not-barrier), 4/4 inconclusive paths byte-verified.
+  `MarkupSubstitutionSink`/`MarkupInterpolationExec` = 0 real-corpus rows; honest
+  classification is FAIL-NO-ELIGIBLE-INSTANCE + disjointness census (request.args files
+  and loadfile files never co-occur at the pin; real dispatcher scope is
+  http.formvalue/getenv). Demonstrated is NOT claimable; Partial with residuals R1-R5.
+- 056 (template-arg untrusted): every bridge stage instrumented on the corpus —
+  TemplateLoadCall 2/2, renderCall 0 rows, includeJoins 0/40 (extensionless +
+  runtime `.ut` append + cross-file 3/4-arg dispatch outside the model), 199
+  request.args rows in 4 files with 0 template loads. Fixtures 3/3 on same pack/HEAD.
+  Partial with residuals R1-R6.
+- Phase 3 exit: per-package table (`PHASE3_TABLE.json`) — all 9 packages end with a
+  measured tag/sanitizer census; binding gaps moved to a model-extension follow-up.
+- Orchestrator re-gate: both `run_pipeline.sh` re-run serially, exit 0 +
+  CONTROLS_GATE_OK (first attempt deadlocked behind my own wrapper-held heavy lock —
+  pipelines self-lock; lesson noted). During reconciliation one 131-vs-357 scare was
+  traced to MY aggregation script overwriting per-package counts (multi-file packages);
+  oracle, CSV, and lane all agreed at 357 throughout.
+- Evidence: `evidence/markup-phase2-20261130/` (052/, 056/, PHASE3_TABLE.json,
+  PHASE2_SUMMARY.md). Pins: luci `b2e0be4b…`, producer `9f486b4…`, extractor
+  `8204f818…`, pack dbscheme `a32b8f63…`. No gate lifts, no `path_found`, no runtime
+  verdicts. Security-40 tally now 29 Demonstrated / 9 Blocked / 2 Partial.

@@ -1,0 +1,48 @@
+{
+ "pins": {
+  "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f",
+  "extractor_binary_sha256_prefix": "8204f818",
+  "pack_dbscheme_sha256_prefix": "a32b8f63"
+ },
+ "positive": {
+  "status": "FAIL-NO-ELIGIBLE-INSTANCE",
+  "census": {
+   "renderCall_rows": 0,
+   "renderScopeName_rows": 0,
+   "loadfile_raw_false_sites": 2,
+   "loadfile_sites_all_dynamic_path": true,
+   "taint_source_files": [
+    "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+    "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+    "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+    "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol"
+   ],
+   "loadfile_files": [
+    "modules/luci-base/ucode/runtime.uc"
+   ],
+   "taint_and_loadfile_same_file": [],
+   "note": "real renders are cross-file runtime.render(...) (dispatcher.uc:953/960) or 3-arg call(tmplfunc,null,scope) (runtime.uc:80) / 4-arg render(call,tmplfunc,null,scope) (runtime.uc:78); D1 models same-file single-object-arg calls only; no request.args-bearing file contains a loadfile(raw_mode:false) render site"
+  }
+ },
+ "near_miss": {
+  "status": "PASS",
+  "instance": "modules/luci-base/ucode/runtime.uc:95 trycompile loadfile(ucode_path,{raw_mode:false})",
+  "bytes": "\t\t\t\tloadfile(ucode_path, { raw_mode: false });",
+  "reason": "real raw_mode:false loadfile whose result is discarded (compile probe, not a render) => correctly yields no renderCall/scope names",
+  "verified": true
+ },
+ "negative": {
+  "status": "PASS",
+  "instance": "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+  "request_args_rows": 7,
+  "loadfile_present": false,
+  "reason": "request-args-bearing backend with no loadfile/render machinery => no render scope names"
+ },
+ "fixture_leg": {
+  "smoke": "scripts/m4-markup-bridge-smoke.sh @ producer HEAD",
+  "verifier": "PASS: 3/3 core witnesses (positive.ut; barrier.ut+dynamic.uc; negative.ut) plus D2/D4/exec/inconclusive controls",
+  "exit": 0,
+  "evidence": "evidence-fixture/{substitution-sink,interpolation-exec,markup-inconclusive}.csv (7 sink rows: 3 strengths x render/include vias; 1 exec; 2 inconclusive)"
+ }
+}

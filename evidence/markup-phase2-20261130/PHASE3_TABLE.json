@@ -1,0 +1,85 @@
+{
+ "pins": {
+  "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f"
+ },
+ "packages": [
+  {
+   "package": "luci-app-bmx7",
+   "expression_tags": 75,
+   "sanitizer_rows": 0,
+   "breakdown": {}
+  },
+  {
+   "package": "luci-app-commands",
+   "expression_tags": 23,
+   "sanitizer_rows": 5,
+   "breakdown": {
+    "partial-entityencode": 5
+   }
+  },
+  {
+   "package": "luci-base",
+   "expression_tags": 30,
+   "sanitizer_rows": 1,
+   "breakdown": {
+    "attribute-safe-barrier": 1
+   }
+  },
+  {
+   "package": "luci-mod-status",
+   "expression_tags": 2,
+   "sanitizer_rows": 0,
+   "breakdown": {}
+  },
+  {
+   "package": "luci-theme-bootstrap",
+   "expression_tags": 39,
+   "sanitizer_rows": 6,
+   "breakdown": {
+    "attribute-safe-barrier": 4,
+    "striptags-not-barrier": 2
+   }
+  },
+  {
+   "package": "luci-theme-footstrap",
+   "expression_tags": 100,
+   "sanitizer_rows": 14,
+   "breakdown": {
+    "attribute-safe-barrier": 14
+   }
+  },
+  {
+   "package": "luci-theme-material",
+   "expression_tags": 33,
+   "sanitizer_rows": 3,
+   "breakdown": {
+    "striptags-not-barrier": 2,
+    "attribute-safe-barrier": 1
+   }
+  },
+  {
+   "package": "luci-theme-openwrt",
+   "expression_tags": 29,
+   "sanitizer_rows": 3,
+   "breakdown": {
+    "striptags-not-barrier": 2,
+    "attribute-safe-barrier": 1
+   }
+  },
+  {
+   "package": "luci-theme-openwrt-2020",
+   "expression_tags": 26,
+   "sanitizer_rows": 3,
+   "breakdown": {
+    "striptags-not-barrier": 2,
+    "attribute-safe-barrier": 1
+   }
+  }
+ ],
+ "totals": {
+  "expression_tags": 357,
+  "sanitizer_rows": 35
+ },
+ "exit_rule": "each package ends as claim-transition or recorded no-bound-sink census; binding gaps R1-R3 tracked as model-extension follow-ups, not silent absences"
+}

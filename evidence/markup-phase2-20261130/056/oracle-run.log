@@ -1,0 +1,68 @@
+{
+ "template_loads": [
+  {
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 75,
+   "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+   "verified": true,
+   "bytes": "let tmplfunc = loadfile(path, { raw_mode: false });\n\n\t\tif (this.env.http.closed)"
+  },
+  {
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 95,
+   "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+   "verified": true,
+   "bytes": "loadfile(ucode_path, { raw_mode: false });\n\t\t\t}\n\t\t\tcatch (ucode_err) {"
+  }
+ ],
+ "render_calls_analyzer_rows": 0,
+ "render_scope_names_analyzer_rows": 0,
+ "request_args_rows": 199,
+ "request_args_per_file": {
+  "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc": 7,
+  "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc": 180,
+  "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc": 4,
+  "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol": 8
+ },
+ "rpc_methods_recognized": 19,
+ "include_joins_analyzer_rows": 0,
+ "include_calls_resolved_roots_distribution": {
+  "0": 40
+ },
+ "controls": {
+  "positive": {
+   "status": "FAIL-NO-ELIGIBLE-INSTANCE",
+   "census": {
+    "renderCall_rows": 0,
+    "renderScopeName_rows": 0,
+    "loadfile_raw_false_sites": 2,
+    "loadfile_sites_all_dynamic_path": true,
+    "taint_source_files": [
+     "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+     "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+     "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+     "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol"
+    ],
+    "loadfile_files": [
+     "modules/luci-base/ucode/runtime.uc"
+    ],
+    "taint_and_loadfile_same_file": [],
+    "note": "real renders are cross-file runtime.render(...) (dispatcher.uc:953/960) or 3-arg call(tmplfunc,null,scope) (runtime.uc:80) / 4-arg render(call,tmplfunc,null,scope) (runtime.uc:78); D1 models same-file single-object-arg calls only; no request.args-bearing file contains a loadfile(raw_mode:false) render site"
+   }
+  },
+  "near_miss": {
+   "status": "PASS",
+   "instance": "modules/luci-base/ucode/runtime.uc:95 trycompile loadfile(ucode_path,{raw_mode:false})",
+   "bytes": "\t\t\t\tloadfile(ucode_path, { raw_mode: false });",
+   "reason": "real raw_mode:false loadfile whose result is discarded (compile probe, not a render) => correctly yields no renderCall/scope names",
+   "verified": true
+  },
+  "negative": {
+   "status": "PASS",
+   "instance": "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+   "request_args_rows": 7,
+   "loadfile_present": false,
+   "reason": "request-args-bearing backend with no loadfile/render machinery => no render scope names"
+  }
+ }
+}

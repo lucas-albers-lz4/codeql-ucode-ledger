@@ -1,0 +1,75 @@
+{
+ "pins": {
+  "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f",
+  "extractor_binary_sha256_prefix": "8204f818",
+  "pack_dbscheme_sha256_prefix": "a32b8f63"
+ },
+ "positive": {
+  "status": "FAIL-NO-ELIGIBLE-INSTANCE",
+  "requirement": "at least one real-corpus MarkupSubstitutionSink row",
+  "census": {
+   "sink_rows": 0,
+   "renderCall_rows": 0,
+   "request_args_files": [
+    "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+    "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+    "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+    "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol"
+   ],
+   "loadfile_raw_false_files": [
+    "modules/luci-base/ucode/runtime.uc"
+   ],
+   "taint_and_loadfile_same_file": [],
+   "dispatcher_taint_sources": "http.formvalue/http.getenv (dispatcher.uc:931-936) outside m3 RequestArgsAccess model",
+   "note": "no request-args-taintable render site exists in the pinned staged corpus under D1: real renders are cross-file runtime.render or 3/4-arg call/render wrappers (runtime.uc:78/80); taint-bearing rpcd backends contain no loadfile render machinery"
+  },
+  "fixture_machinery_leg": "evidence-fixture/substitution-sink.csv: 7 rows incl. positive.ut raw witness; verifier PASS 3/3 (SMOKE_EXIT=0)"
+ },
+ "near_miss": {
+  "status": "PASS",
+  "requirement": "a real barriered substitution excluded from results",
+  "instances": [
+   {
+    "file": "modules/luci-base/ucode/template/sysauth.ut",
+    "line": 25,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" value=\"{{ entityencode(duser, true) }}\" />"
+   },
+   {
+    "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut",
+    "line": 15,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input name=\"luci_username\" id=\"luci_username\" type=\"text\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\">"
+   },
+   {
+    "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "line": 104,
+    "label": "attribute-safe-barrier",
+    "verified": true,
+    "root_name": "duser",
+    "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" id=\"luci_username\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\" />"
+   }
+  ],
+  "scope_binding_bytes": {
+   "dispatcher.uc:948": "\t\t\t\t\tlet scope = { duser: 'root', fuser: user };",
+   "dispatcher.uc:953": "\t\t\t\t\t\t\treturn runtime.render(theme_sysauth, scope);",
+   "dispatcher.uc:960": "\t\t\t\t\treturn runtime.render('sysauth', scope);"
+  },
+  "excluded_from_sink_rows": true,
+  "reason": "entityencode(duser, true) is attribute-safe (html.c encodes quotes with true arg); duser is a real render scope name; barrier exclusion holds"
+ },
+ "negative": {
+  "status": "PASS",
+  "requirement": "a .ut with no resolved render caller producing nothing",
+  "instance": "applications/luci-app-bmx7/ucode/template/bmx7/bmxnodes.ut",
+  "expression_tags": 21,
+  "loadfile_references_in_staged_uc": [],
+  "sink_rows_for_file": 0,
+  "reason": "bmxnodes.ut carries expression tags but no staged .uc loadfile/render caller references it; zero sink rows"
+ }
+}

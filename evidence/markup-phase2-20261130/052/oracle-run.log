@@ -1,0 +1,70 @@
+{
+ "pins": {
+  "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f",
+  "extractor_binary_sha256_prefix": "8204f818",
+  "pack_dbscheme_sha256_prefix": "a32b8f63"
+ },
+ "sanitizer_label_counts": {
+  "partial-entityencode": 5,
+  "attribute-safe-barrier": 22,
+  "striptags-not-barrier": 8
+ },
+ "sanitizer_rows_verified": "35/35",
+ "all_barrier_rows_carry_true_arg": true,
+ "expression_tags_ut_total": 357,
+ "raw_strength_tags_derived": 322,
+ "entityencode_refs_remeasured": 28,
+ "entityencode_outermost_tag_calls": 27,
+ "entityencode_untagged_occurrences": [
+  {
+   "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+   "line": 86,
+   "line_text": "{% const fs_page = entityencode(join('-', length(ctx.path) ? ctx.path : ctx.request_path), true) %}"
+  }
+ ],
+ "baseline_160_context": {
+  "substitutions": 274,
+  "entityencode_refs": 28,
+  "note": "entityencode side matches (28=28); substitution side remeasures 357 (analyzer=source), 274 not reproduced under ExpressionTag semantics"
+ },
+ "sink_rows": 0,
+ "exec_rows": 0,
+ "inconclusive_rows_verified": 4,
+ "template_load_rows_verified": 2,
+ "near_miss_duser_barrier_rows": [
+  {
+   "file": "modules/luci-base/ucode/template/sysauth.ut",
+   "line": 25,
+   "label": "attribute-safe-barrier",
+   "verified": true,
+   "root_name": "duser",
+   "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" value=\"{{ entityencode(duser, true) }}\" />"
+  },
+  {
+   "file": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut",
+   "line": 15,
+   "label": "attribute-safe-barrier",
+   "verified": true,
+   "root_name": "duser",
+   "line_text": "<input name=\"luci_username\" id=\"luci_username\" type=\"text\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\">"
+  },
+  {
+   "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+   "line": 104,
+   "label": "attribute-safe-barrier",
+   "verified": true,
+   "root_name": "duser",
+   "line_text": "<input class=\"cbi-input-text\" type=\"text\" name=\"luci_username\" id=\"luci_username\" autocomplete=\"username\" value=\"{{ entityencode(duser, true) }}\" />"
+  }
+ ],
+ "dispatcher_scope_bytes": {
+  "948": "\t\t\t\t\tlet scope = { duser: 'root', fuser: user };",
+  "953": "\t\t\t\t\t\t\treturn runtime.render(theme_sysauth, scope);",
+  "960": "\t\t\t\t\treturn runtime.render('sysauth', scope);"
+ },
+ "runtime_path_construction_bytes": {
+  "119": "\t\tlet ucode_path = `${template_directory}/${path}.ut`;",
+  "note": "runtime appends .ut + prefixes template_directory; bridge matches literal paths as written (MarkupBridge.qll:106-114, 278-286) => extensionless real paths resolve to no root"
+ }
+}

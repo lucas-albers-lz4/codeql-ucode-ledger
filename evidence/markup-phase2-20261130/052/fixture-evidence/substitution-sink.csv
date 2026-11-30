@@ -1,0 +1,8 @@
+"URL for tag","col1"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/child.ut:1:5:1:18","markup substitution sink [include]: scope name 'hostname' (raw) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/exec.ut:1:1:1:14","markup substitution sink [render]: scope name 'hostname' (raw) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/nested.ut:1:5:1:43","markup substitution sink [render]: scope name 'hostname' (partial-entityencode) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/nested_rev.ut:1:5:1:43","markup substitution sink [render]: scope name 'hostname' (striptags-not-barrier) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/partial.ut:1:5:1:32","markup substitution sink [render]: scope name 'hostname' (partial-entityencode) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/positive.ut:1:5:1:18","markup substitution sink [render]: scope name 'hostname' (raw) - model-dependent interpolation boundary, not path_found"
+"file:///root/workspace/work/phase2-20261130/producer/ql/test/markup-bridge/tpl/striptags.ut:1:5:1:29","markup substitution sink [render]: scope name 'hostname' (striptags-not-barrier) - model-dependent interpolation boundary, not path_found"

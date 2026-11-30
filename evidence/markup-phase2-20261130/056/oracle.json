@@ -1,0 +1,974 @@
+{
+ "pins": {
+  "luci": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "producer": "9f486b40e5c54ad12d7de5c407858afaaf83a49f",
+  "extractor_binary_sha256_prefix": "8204f818",
+  "pack_dbscheme_sha256_prefix": "a32b8f63"
+ },
+ "template_loads": [
+  {
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 75,
+   "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+   "verified": true,
+   "bytes": "let tmplfunc = loadfile(path, { raw_mode: false });\n\n\t\tif (this.env.http.closed)"
+  },
+  {
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 95,
+   "message": "template-load raw_mode:false path-arg=identifier [inconclusive]",
+   "verified": true,
+   "bytes": "loadfile(ucode_path, { raw_mode: false });\n\t\t\t}\n\t\t\tcatch (ucode_err) {"
+  }
+ ],
+ "render_calls_analyzer_rows": 0,
+ "render_scope_names_analyzer_rows": 0,
+ "runtime_render_region_bytes": {
+  "74-81": [
+   "\trender_ucode: function(path, scope) {",
+   "\t\tlet tmplfunc = loadfile(path, { raw_mode: false });",
+   "",
+   "\t\tif (this.env.http.closed)",
+   "\t\t\trender(call, tmplfunc, null, scope ?? {});",
+   "\t\telse",
+   "\t\t\tcall(tmplfunc, null, scope ?? {});",
+   "\t},"
+  ],
+  "93-96": [
+   "\t\tif (access(ucode_path)) {",
+   "\t\t\ttry {",
+   "\t\t\t\tloadfile(ucode_path, { raw_mode: false });",
+   "\t\t\t}"
+  ]
+ },
+ "d1_shape_requirement": "MarkupBridge.qll:67-75 renderCall = argCount(call,1) + same-file declarator load->callee name",
+ "source_render_census": {
+  "pin_wide_enumeration": {
+   "n_uc": 21,
+   "n_rpcd": 17,
+   "pass_disagreements": []
+  },
+  "staged_subset_files": 21,
+  "staged_subset_sites": 89,
+  "dispatcher_sites": [
+   {
+    "line": 27,
+    "kind": "render-call"
+   },
+   {
+    "line": 44,
+    "kind": "render-call"
+   },
+   {
+    "line": 722,
+    "kind": "render-call"
+   },
+   {
+    "line": 787,
+    "kind": "render-call"
+   },
+   {
+    "line": 797,
+    "kind": "render-call"
+   },
+   {
+    "line": 805,
+    "kind": "render-call"
+   },
+   {
+    "line": 953,
+    "kind": "render-call"
+   },
+   {
+    "line": 960,
+    "kind": "render-call"
+   }
+  ],
+  "runtime_sites": [
+   {
+    "line": 75,
+    "kind": "loadfile",
+    "raw_mode_false": true
+   },
+   {
+    "line": 78,
+    "kind": "render-call"
+   },
+   {
+    "line": 80,
+    "kind": "call-tmplfunc"
+   },
+   {
+    "line": 87,
+    "kind": "render-dot-call"
+   },
+   {
+    "line": 95,
+    "kind": "loadfile",
+    "raw_mode_false": true
+   },
+   {
+    "line": 127,
+    "kind": "render-call"
+   },
+   {
+    "line": 129,
+    "kind": "render-call"
+   },
+   {
+    "line": 141,
+    "kind": "render-call"
+   },
+   {
+    "line": 141,
+    "kind": "render-call"
+   },
+   {
+    "line": 183,
+    "kind": "render-call"
+   }
+  ],
+  "out_of_db_rpcd_backends": [
+   "modules/luci-mod-dashboard/root/usr/share/rpcd/ucode/luci.dashboard",
+   "protocols/luci-proto-openconnect/root/usr/share/rpcd/ucode/luci.openconnect",
+   "protocols/luci-proto-openfortivpn/root/usr/share/rpcd/ucode/luci.openfortivpn",
+   "protocols/luci-proto-wireguard/root/usr/share/rpcd/ucode/luci.wireguard"
+  ],
+  "note": "brief binds rpcd set to routing-remeasure stage (13 blobs); pin-wide rpcd = 17; 4 backends out of DB scope by brief binding, incl. luci.dashboard (request.args at :67)"
+ },
+ "dispatcher_scope_bytes": {
+  "931": "\t\t\t\tlet user = http.getenv('HTTP_AUTH_USER');",
+  "932": "\t\t\t\tlet pass = http.getenv('HTTP_AUTH_PASS');",
+  "935": "\t\t\t\t\tuser = http.formvalue('luci_username');",
+  "936": "\t\t\t\t\tpass = http.formvalue('luci_password');",
+  "948": "\t\t\t\t\tlet scope = { duser: 'root', fuser: user };",
+  "949": "\t\t\t\t\tlet theme_sysauth = `themes/${basename(runtime.env.media)}/sysauth`;",
+  "953": "\t\t\t\t\t\t\treturn runtime.render(theme_sysauth, scope);",
+  "960": "\t\t\t\t\treturn runtime.render('sysauth', scope);"
+ },
+ "request_args_rows": 199,
+ "request_args_per_file": {
+  "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc": 7,
+  "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc": 180,
+  "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc": 4,
+  "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol": 8
+ },
+ "request_args_sample_bytes": {
+  "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc": {
+   "line": 96,
+   "text": "if (request.args && request.args.service_name && stat(`${logdir}/${request.args.service_name}.log`)?.type == 'file' ) {"
+  },
+  "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc": {
+   "line": 291,
+   "text": "const id = request.args.id || '';"
+  },
+  "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc": {
+   "line": 139,
+   "text": "const form_data = request.args.form_data;"
+  },
+  "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol": {
+   "line": 40,
+   "text": "if (request.args.name == etherwake || request.args.name == wakeonlan) {"
+  }
+ },
+ "request_args_source_census_files": [
+  "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+  "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+  "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+  "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol",
+  "modules/luci-base/root/usr/share/rpcd/ucode/luci",
+  "modules/luci-mod-dashboard/root/usr/share/rpcd/ucode/luci.dashboard"
+ ],
+ "request_args_reconciliation": {
+  "source_files": 6,
+  "analyzer_files": 4,
+  "in_db_agreement": [
+   "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+   "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+   "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+   "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol"
+  ],
+  "staged_not_extracted": [
+   "modules/luci-base/root/usr/share/rpcd/ucode/luci"
+  ],
+  "not_staged_brief_binding": [
+   "modules/luci-mod-dashboard/root/usr/share/rpcd/ucode/luci.dashboard"
+  ]
+ },
+ "rpc_methods_recognized": 19,
+ "rpc_methods_recognized_per_file": {
+  "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc": 4,
+  "applications/luci-app-example/root/usr/share/rpcd/ucode/example.uc": 2,
+  "applications/luci-app-rustdesk-server/root/usr/share/rpcd/ucode/rustdesk-server.uc": 5,
+  "applications/luci-app-weechat/root/usr/share/rpcd/ucode/weechat.uc": 4,
+  "applications/luci-app-wifihistory/root/usr/share/rpcd/ucode/wifihistory.uc": 2,
+  "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol": 2
+ },
+ "method_shapes_unrecognized": {
+  "docker_rpc_arrow_call_methods": 58,
+  "docker_rpc_function_call_methods": 0,
+  "tailscale_assignment_methods": 7,
+  "tailscale_function_call_bodies": 7
+ },
+ "method_shape_sample_bytes": {
+  "docker_arrow_342": "\tversion: { call: () => call_docker('GET', '/version') },",
+  "docker_dispatch_500": "\tconst result = methods[obj_name][method_name].call(request);",
+  "tailscale_assign_38": "methods.get_status = {",
+  "ddns_function_201": "\tget_ddns_state: {",
+  "ddns_function_202": "\t\tcall: function() {"
+ },
+ "rpcCallFn_type_constraint": "m3/Models.qll:375-384 returns UCODE::FunctionExpression; arrow fns and assignment-style tables not recognized",
+ "include_joins_analyzer_rows": 0,
+ "include_calls_analyzer_rows": 40,
+ "include_calls_resolved_roots_distribution": {
+  "0": 40
+ },
+ "source_include_census": {
+  "categories": {
+   "literal-scope-no-samename": 21,
+   "literal-no-scope": 14,
+   "dynamic-path": 2,
+   "literal-scope-samename-shorthand": 3
+  },
+  "examples": {
+   "literal-scope-no-samename": [
+    "applications/luci-app-bmx7/ucode/template/bmx7/bmxnodes.ut",
+    24,
+    "'header'",
+    "{ }"
+   ],
+   "literal-no-scope": [
+    "applications/luci-app-commands/ucode/template/commands.ut",
+    168,
+    "'footer'",
+    ""
+   ],
+   "dynamic-path": [
+    "modules/luci-base/ucode/template/footer.ut",
+    40,
+    "`themes/${theme}/footer`",
+    ""
+   ],
+   "literal-scope-samename-shorthand": [
+    "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+    75,
+    "'themes/footstrap/partials/head'",
+    "{ boardinfo, fs_defaults }"
+   ]
+  },
+  "dynamic": [
+   [
+    "modules/luci-base/ucode/template/footer.ut",
+    40,
+    "`themes/${theme}/footer`"
+   ],
+   [
+    "modules/luci-base/ucode/template/header.ut",
+    7,
+    "`themes/${theme}/header`"
+   ]
+  ],
+  "scope_shapes": {
+   "{ }": 8,
+   "{ css: `\n\t\t.commands {\n\t\t\tdisplay: flex;\n\t\t\tflex-wrap: wrap;\n\t\t}\n\n\t\t.commandbox {\n\t\t\tflex: 0 0 30%;\n\t\t\tmargin: .5em;\n\t\t\tdisplay: flex;\n\t\t\tflex-direction: column;\n\t\t}\n\n\t\t.commandbox > p,\n\t\t.commandbox > p > * {\n\t\t\tdisplay: block;\n\t\t}\n\n\t\t.commandbox div {\n\t\t\tmargin-top: auto;\n\t\t}\n\t` }": 1,
+   "": 16,
+   "{ blank_page: true, css: `\n        .alert-success {\n            color: #3c763d;\n            background-color: #dff0d8;\n            border-color: #d6e9c6;\n        }\n\n        .alert {\n            padding: 15px;\n            margin-bottom: 20px;\n            border: 1px solid transparent;\n            border-radius: 4px;\n        }\n\n        .alert-warning {\n            color: #8a6d3b;\n            background-color: #fcf8e3;\n            border-color: #faebcc;\n        }\n    ` }": 1,
+   "{ blank_page: true }": 5,
+   "{ boardinfo, fs_defaults }": 1,
+   "{ boardinfo }": 1,
+   "{ body: '<path d=\"M15 6l-6 6 6 6\"/>' }": 1,
+   "{ boardinfo, empty_password }": 1,
+   "{ body: '<path d=\"M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4\"/><path d=\"M14 12h7m0 0-3-3m3 3-3 3\"/>' }": 1,
+   "{\n\t\ttitle: _('No password set!'),\n\t\ttext: _('There is no password set on this router. Please configure a root password to protect the web interface.'),\n\t\tpath: \"admin/system/admin\",\n\t\tlabel: _('Go to password configuration...')\n\t}": 1,
+   "{\n\t\ttitle: _('System running in recovery (initramfs) mode.'),\n\t\ttext: _('No changes to settings will be stored and are lost after rebooting. This mode should only be used to install a firmware upgrade'),\n\t\tpath: \"admin/system/flash\",\n\t\tlabel: _('Go to firmware upgrade...')\n\t}": 1,
+   "{\n\t\ttitle: _('JavaScript required!'),\n\t\ttext: _('You must enable JavaScript in your browser or LuCI will not work properly.')\n\t}": 1,
+   "{ body: '<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.5 16.5 21 21\"/>' }": 1
+  },
+  "analyzer_site_set_agreement": true
+ },
+ "markup_baseline": {
+  "pin": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "n_ut": 33,
+  "method": "pass A regex on {#comment#}-stripped text; pass B char scanner",
+  "totals_pass_a": {
+   "expression_tags": 357,
+   "entityencode": 28,
+   "striptags": 13,
+   "include_calls": 40
+  },
+  "totals_pass_b": {
+   "expression_tags": 357,
+   "entityencode": 28,
+   "striptags": 13,
+   "include_calls": 40
+  },
+  "pass_disagreements": [],
+  "files": [
+   {
+    "path": "applications/luci-app-bmx7/ucode/template/bmx7/bmxnodes.ut",
+    "sha256": "76a832d90e6e382189259320416d577ac6600e6a14d82e5f81edaaac7cffcf7a",
+    "pass_a": {
+     "expression_tags": 21,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 21,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "applications/luci-app-bmx7/ucode/template/bmx7/bmxstatus.ut",
+    "sha256": "13945589b4b0ee743dc7b97c3085bad87eb7ede2d6028aafb9cb9cd6df0e0430",
+    "pass_a": {
+     "expression_tags": 37,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 37,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "applications/luci-app-bmx7/ucode/template/bmx7/bmxtopology.ut",
+    "sha256": "7a5991e80585c2e4ec73054bb0dcab67c81c42fb40c0801d6d0e19869f718363",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "applications/luci-app-bmx7/ucode/template/bmx7/bmxtunnels.ut",
+    "sha256": "c811f8701453f02870652580d2de6577ed5f159c3e7de6f5b5d51f2aaa7de7e9",
+    "pass_a": {
+     "expression_tags": 15,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 15,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "applications/luci-app-commands/ucode/template/commands.ut",
+    "sha256": "67ab30c1252df2dc8b3bdfeb4b19a2544ffac296b9c9bf8f0aca8c922b165a77",
+    "pass_a": {
+     "expression_tags": 17,
+     "entityencode": 3,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 17,
+     "entityencode": 3,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "applications/luci-app-commands/ucode/template/commands_public.ut",
+    "sha256": "ebe4ec5f703db4707b0239a121f5d227178b4c44ca3ae5789356ddfe55579ab3",
+    "pass_a": {
+     "expression_tags": 6,
+     "entityencode": 2,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 6,
+     "entityencode": 2,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/csrftoken.ut",
+    "sha256": "a2f223208d9ff2c3e1bfa808f11d74636028b4902973afb5b7f336328f7e2160",
+    "pass_a": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/error404.ut",
+    "sha256": "8fa2306435be3aca3ca59b09adaaa0190292c6cfe2fecda9df4eb3eeac5b8552",
+    "pass_a": {
+     "expression_tags": 5,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 5,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/error500.ut",
+    "sha256": "6c7a519229524d7a34b18c5da97cb8b05f622ee0938fe1a4b2d2516a6adf1887",
+    "pass_a": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/footer.ut",
+    "sha256": "5625f938d625ff406e53434d37aa7643cc09e11f74379887a4ba154021240495",
+    "pass_a": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "pass_b": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/header.ut",
+    "sha256": "67132f2d1c1cf743f3e4ce11d660a5a2569b461804a63914061fe956171be6c2",
+    "pass_a": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "pass_b": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/sysauth.ut",
+    "sha256": "8c1dcf98cd29410021ed4f5f9dc668f8c70c0227f39f97f60f7205f9d52fa5bb",
+    "pass_a": {
+     "expression_tags": 9,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 9,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-base/ucode/template/view.ut",
+    "sha256": "785bf7d4cceb5cdd9f113cbede0bde5b69e35b69cc1b51d2e498665d50091d62",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "modules/luci-mod-status/ucode/template/admin_status/index.ut",
+    "sha256": "652842b1e54f8a2904458ae1f5693ddfc68b97f106d8b8ff48a4d8747d673019",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 3
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 3
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/footer.ut",
+    "sha256": "b5cb417ca73c02226679ab2412e272dcf6851eee134c521fc316c39a81ecfa4e",
+    "pass_a": {
+     "expression_tags": 7,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 7,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut",
+    "sha256": "eca05b1e4d8391e36a08bcd0b3d0135d2addb37b9e574bd7db98d56f4835e0a3",
+    "pass_a": {
+     "expression_tags": 26,
+     "entityencode": 2,
+     "striptags": 3,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 26,
+     "entityencode": 2,
+     "striptags": 3,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/sysauth.ut",
+    "sha256": "7e4702c063c95734ec3157121dc59802ff51ed2c1b73c405cd9831ddd2e0c337",
+    "pass_a": {
+     "expression_tags": 6,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 6,
+     "entityencode": 1,
+     "striptags": 0,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/footer.ut",
+    "sha256": "782321244ddba4219764db707b6906c7be7f04a12510330da023c9bb0f248d4d",
+    "pass_a": {
+     "expression_tags": 7,
+     "entityencode": 6,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 7,
+     "entityencode": 6,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+    "sha256": "7653f8353e5bb1062b3f5a901e6b2488af5ed59b530f3c5721169f0e8fa32977",
+    "pass_a": {
+     "expression_tags": 9,
+     "entityencode": 2,
+     "striptags": 1,
+     "include_calls": 6
+    },
+    "pass_b": {
+     "expression_tags": 9,
+     "entityencode": 2,
+     "striptags": 1,
+     "include_calls": 6
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/brand.ut",
+    "sha256": "97213de5baf09a12d65fd65dfa6df2f65ac619a23df9e7b2a83f124e39413387",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 1,
+     "striptags": 1,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 1,
+     "striptags": 1,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/head.ut",
+    "sha256": "0ead14d53ec238ced1ddeaa6e0d09f7403475d0e5b4a87ffc294c9ba8bff360d",
+    "pass_a": {
+     "expression_tags": 46,
+     "entityencode": 1,
+     "striptags": 1,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 46,
+     "entityencode": 1,
+     "striptags": 1,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/icon.ut",
+    "sha256": "c9d806d43871227ed6164a1c55aaf8d4c48627cb2a8ef427da122ddc6a3e1735",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/logout.ut",
+    "sha256": "01cbe49c9098a749fa92e5d2332614344967c80d5c7d0912495aeb65f772fe9a",
+    "pass_a": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "pass_b": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/notice.ut",
+    "sha256": "23b7c066ae794476ecfd0f63898d89b82908cc8096eaa149eb824bbd70a26e5d",
+    "pass_a": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 4,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/notices.ut",
+    "sha256": "6ada593c435f0064da58974668ec3e0688843ac657171397686f5c58f52505f5",
+    "pass_a": {
+     "expression_tags": 0,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 3
+    },
+    "pass_b": {
+     "expression_tags": 0,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 3
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/search.ut",
+    "sha256": "785656c054b02cd8539ad805860cf498c939a404884a582519edefe48109d956",
+    "pass_a": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "pass_b": {
+     "expression_tags": 3,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 1
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/sysauth.ut",
+    "sha256": "2428e3762f029bbe64b34d2416edf6ddf1228671c04907ec9f7d85643c0c5345",
+    "pass_a": {
+     "expression_tags": 23,
+     "entityencode": 5,
+     "striptags": 1,
+     "include_calls": 2
+    },
+    "pass_b": {
+     "expression_tags": 23,
+     "entityencode": 5,
+     "striptags": 1,
+     "include_calls": 2
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-material/ucode/template/themes/material/footer.ut",
+    "sha256": "11645e45340e970b78039dcd242b0381d7e34c3604f4a1e4db9201621952ef2b",
+    "pass_a": {
+     "expression_tags": 5,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 5,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-material/ucode/template/themes/material/header.ut",
+    "sha256": "1650823a3ee8218525b7de4a01fe28eb1e4b34d8b7691c78f8de49c806a7babe",
+    "pass_a": {
+     "expression_tags": 28,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 28,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/footer.ut",
+    "sha256": "9a9bcb8168db705f5d1816943b58cbfdacb2bae2dbb46fe2bf66bffad5429316",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-openwrt-2020/ucode/template/themes/openwrt2020/header.ut",
+    "sha256": "61c541f0bcac66a60d132975f78d7368a683753e72e2b430607d2e804f938a5e",
+    "pass_a": {
+     "expression_tags": 24,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 24,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/footer.ut",
+    "sha256": "26a157017e3d7afe52486760b737e590e98ac3faf52659a4b413d68e1c4c37a7",
+    "pass_a": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 2,
+     "entityencode": 0,
+     "striptags": 0,
+     "include_calls": 0
+    },
+    "agree": true
+   },
+   {
+    "path": "themes/luci-theme-openwrt/ucode/template/themes/openwrt.org/header.ut",
+    "sha256": "e637d00a1ad5efc15d2f54a0e296775edf1175a4c49f73521b2dd86cb05f8844",
+    "pass_a": {
+     "expression_tags": 27,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "pass_b": {
+     "expression_tags": 27,
+     "entityencode": 1,
+     "striptags": 2,
+     "include_calls": 0
+    },
+    "agree": true
+   }
+  ]
+ },
+ "include_byte_receipts": {
+  "footer_dynamic_40": "{% include(`themes/${theme}/footer`) %}",
+  "header_dynamic_7": "\tinclude(`themes/${theme}/header`);",
+  "sysauth_literal_36": "{% include('header', { blank_page: true }) %}"
+ },
+ "resolution_gap": "resolvedTemplateRoot (MarkupBridge.qll:106-114) and resolvedIncludeRoot (MarkupBridge.qll:278-286) match full path / relative suffix / basename of the LITERAL path as written; real luci paths are extensionless ('header', 'sysauth') while staged roots end '.ut'. The runtime appends '.ut' and prefixes template_directory at runtime.uc:119 (ucode_path = `${template_directory}/${path}.ut`), which the bridge does not model => 0/2 render paths and 0/40 include paths resolve; all fixture paths carry .ut suffixes",
+ "runtime_path_construction_bytes": {
+  "runtime.uc:119": "\t\tlet ucode_path = `${template_directory}/${path}.ut`;",
+  "runtime.uc:127": "\t\t\t\tthis.render_ucode(ucode_path, scope);"
+ },
+ "shorthand_scope_includes": [
+  {
+   "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+   "line": 75,
+   "bytes": "{% include('themes/footstrap/partials/head', { boardinfo, fs_defaults }) %}"
+  },
+  {
+   "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+   "line": 166,
+   "bytes": "\t\t\t\t\t{% include('themes/footstrap/partials/brand', { boardinfo }) %}"
+  },
+  {
+   "file": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut",
+   "line": 208,
+   "bytes": "\t\t\t\t\t{% include('themes/footstrap/partials/notices', { boardinfo, empty_password }) %}"
+  }
+ ],
+ "shorthand_scope_note": "{ boardinfo, fs_defaults } / { boardinfo } / { boardinfo, empty_password } are shorthand same-name identifier scopes (3 of 40 includes; census 21 literal-no-samename + 3 shorthand + 14 no-scope + 2 dynamic). includeScopeJoin (MarkupBridge.qll:294-306) requires UcodeMarkup::Pair with identifier value = key name; shorthand AST representation not verified. Moot for rows: all three paths are extensionless ('themes/footstrap/partials/...') and resolve to no root, and renderScopeName yields 0 parent scopes, so includeSubstitutionSink has no tainted input regardless",
+ "inconclusive_rows": [
+  {
+   "kind": "inconclusive-render-path",
+   "basename_line": "runtime.uc:75",
+   "verified": true,
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 75,
+   "text": "let tmplfunc = loadfile(path, { raw_mode: false });"
+  },
+  {
+   "kind": "inconclusive-render-path",
+   "basename_line": "runtime.uc:95",
+   "verified": true,
+   "file": "modules/luci-base/ucode/runtime.uc",
+   "line": 95,
+   "text": "loadfile(ucode_path, { raw_mode: false });"
+  },
+  {
+   "kind": "inconclusive-include-path",
+   "basename_line": "footer.ut:40",
+   "verified": true,
+   "file": "modules/luci-base/ucode/template/footer.ut",
+   "line": 40,
+   "text": "{% include(`themes/${theme}/footer`) %}"
+  },
+  {
+   "kind": "inconclusive-include-path",
+   "basename_line": "header.ut:7",
+   "verified": true,
+   "file": "modules/luci-base/ucode/template/header.ut",
+   "line": 7,
+   "text": "include(`themes/${theme}/header`);"
+  }
+ ],
+ "controls": {
+  "positive": {
+   "status": "FAIL-NO-ELIGIBLE-INSTANCE",
+   "census": {
+    "renderCall_rows": 0,
+    "renderScopeName_rows": 0,
+    "loadfile_raw_false_sites": 2,
+    "loadfile_sites_all_dynamic_path": true,
+    "taint_source_files": [
+     "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+     "applications/luci-app-dockerman/root/usr/share/rpcd/ucode/docker_rpc.uc",
+     "applications/luci-app-tailscale-community/root/usr/share/rpcd/ucode/tailscale.uc",
+     "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol"
+    ],
+    "loadfile_files": [
+     "modules/luci-base/ucode/runtime.uc"
+    ],
+    "taint_and_loadfile_same_file": [],
+    "note": "real renders are cross-file runtime.render(...) (dispatcher.uc:953/960) or 3-arg call(tmplfunc,null,scope) (runtime.uc:80) / 4-arg render(call,tmplfunc,null,scope) (runtime.uc:78); D1 models same-file single-object-arg calls only; no request.args-bearing file contains a loadfile(raw_mode:false) render site"
+   }
+  },
+  "near_miss": {
+   "status": "PASS",
+   "instance": "modules/luci-base/ucode/runtime.uc:95 trycompile loadfile(ucode_path,{raw_mode:false})",
+   "bytes": "\t\t\t\tloadfile(ucode_path, { raw_mode: false });",
+   "reason": "real raw_mode:false loadfile whose result is discarded (compile probe, not a render) => correctly yields no renderCall/scope names",
+   "verified": true
+  },
+  "negative": {
+   "status": "PASS",
+   "instance": "applications/luci-app-ddns/root/usr/share/rpcd/ucode/ddns.uc",
+   "request_args_rows": 7,
+   "loadfile_present": false,
+   "reason": "request-args-bearing backend with no loadfile/render machinery => no render scope names"
+  }
+ },
+ "fixture_leg": {
+  "smoke": "scripts/m4-markup-bridge-smoke.sh @ producer HEAD",
+  "verifier": "PASS: 3/3 core witnesses (positive.ut; barrier.ut+dynamic.uc; negative.ut) plus D2/D4/exec/inconclusive controls",
+  "exit": 0,
+  "evidence": "evidence-fixture/{substitution-sink,interpolation-exec,markup-inconclusive}.csv (7 sink rows: 3 strengths x render/include vias; 1 exec; 2 inconclusive)"
+ }
+}
