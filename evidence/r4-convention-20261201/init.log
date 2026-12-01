@@ -1,0 +1,18 @@
+Calculating baseline information in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage
+Calculated baseline information for languages:  (38ms).
+Resolving extractor ucode.
+Successfully loaded extractor ucode (ucode) from /root/workspace/work/security-extension-20261125/routing-remeasure/producer/extractor-pack.
+Created skeleton CodeQL database at /root/.hermes/profiles/work/cache/scratch/r4-verify/db. This in-progress database is ready to be populated by an extractor.
+Scanning for files in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage...
+/root/.hermes/profiles/work/cache/scratch/r4-verify/db: Indexing files in in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage...
+Running command in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage: [/root/workspace/work/security-extension-20261125/routing-remeasure/producer/extractor-pack/tools/index-files.sh, /root/.hermes/profiles/work/cache/scratch/r4-verify/db/working/files-to-index13562155754748939121.list]
+Running pre-finalize script /root/workspace/work/security-extension-20261125/routing-remeasure/producer/extractor-pack/tools/pre-finalize.sh in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage.
+Running command in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage: [/root/workspace/work/security-extension-20261125/routing-remeasure/producer/extractor-pack/tools/pre-finalize.sh]
+[2026-12-01 19:47:46] [build-stderr] Scanning for files in /root/.hermes/profiles/work/cache/scratch/r4-verify/stage...
+Pre-finalize script /root/workspace/work/security-extension-20261125/routing-remeasure/producer/extractor-pack/tools/pre-finalize.sh completed in 1045 ms.
+Running TRAP import for CodeQL database at /root/.hermes/profiles/work/cache/scratch/r4-verify/db...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 571.10 KiB; string pool: 2.08 MiB).
+TRAP import complete (1.2s).
+Finished zipping source archive (46.92 KiB).

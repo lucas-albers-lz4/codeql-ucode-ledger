@@ -1,0 +1,48 @@
+{
+ "luci": {
+  "pin": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+  "total_blobs": 5323,
+  "extensionless_pin_wide": 256,
+  "rpcd_ucode_dir_members_total": 17,
+  "rpcd_ucode_dir_uc_extension": 7,
+  "rpcd_ucode_dir_no_shebang_non_uc_ext": 8,
+  "rpcd_ucode_dir_ucode_shebang": 2,
+  "usr_libexec_rpcd_shell_backends": 9,
+  "usr_share_ucode_theme_markers_non_ucode": 2,
+  "exec_dir_no_shebang_total": 10,
+  "exec_dir_no_shebang_ucode": 8,
+  "exec_dir_no_shebang_non_ucode": 2,
+  "acl_d_json_count": 119
+ },
+ "packages": {
+  "pin": "07e0d16305d2b5903b37ad7913e33e18795f81a4",
+  "total_blobs": 4918,
+  "extensionless_pin_wide": 1762,
+  "rpcd_ucode_dir_members_total": 1,
+  "rpcd_ucode_dir_no_shebang_ucode": 1,
+  "exec_dir_non_ucode_ext_surveyed": 166,
+  "exec_dir_no_shebang_total": 48,
+  "exec_dir_no_shebang_refined": {
+   "shell": 11,
+   "ucode": 1,
+   "json": 1,
+   "placeholder": 1,
+   "lua": 34
+  },
+  "exec_dir_ucode_shebang": 1,
+  "acl_d_json_count": 0
+ },
+ "phase2_corpus": {
+  "staged": 54,
+  "extracted": 49,
+  "silent_drops": 5,
+  "drops": [
+   "usr/share/rpcd/ucode/luci",
+   "usr/share/rpcd/ucode/luci.adblock-fast",
+   "usr/share/rpcd/ucode/luci.advanced-reboot",
+   "usr/share/rpcd/ucode/luci.lldpd",
+   "usr/share/rpcd/ucode/luci.upnp"
+  ],
+  "drop_mechanism": "staged mode + repo-layout stage: installed_path=strip_prefix(staged_root) keeps applications/*/root/... so usr/share/rpcd/ucode/ prefix rule misses; no shebang/extension fallback -> excluded no_ucode_route (static derivation, see DECISION-NOTE.md)"
+ }
+}

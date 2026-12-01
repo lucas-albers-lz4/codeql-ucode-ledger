@@ -1,0 +1,2372 @@
+{
+ "repo": "lucas-albers-lz4/luci (blobless checkout /root/workspace/luci-fork)",
+ "pin": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+ "method": "git ls-tree -r <pin> + git show <pin>:<path> (first 2 lines); installed-path mapping mirrors extractor.rs installed_path_for_source @9f486b40",
+ "total_blobs": 5323,
+ "extensionless_pin_wide": 256,
+ "extensionless_by_installed_prefix": {
+  "applications/luci-app-advanced-reboot/tests": 10,
+  "usr/libexec/rpcd": 3,
+  "lib/upgrade/keep.d": 2,
+  "themes/luci-theme-bootstrap/htdocs": 2,
+  "usr/share/ucode": 2,
+  ".gitignore": 1,
+  "LICENSE": 1,
+  "NOTICE": 1,
+  "applications/luci-app-acl/Makefile": 1,
+  "applications/luci-app-acme/Makefile": 1,
+  "applications/luci-app-adblock-fast/Makefile": 1,
+  "etc/uci-defaults/40_luci-adblock-fast": 1,
+  "etc/uci-defaults/95_adblock-fast-api": 1,
+  "applications/luci-app-adblock/Makefile": 1,
+  "etc/uci-defaults/95-luci-app-adblock-housekeeping": 1,
+  "applications/luci-app-adguardhome/Makefile": 1,
+  "applications/luci-app-advanced-reboot/Makefile": 1,
+  "etc/uci-defaults/40_luci-advanced-reboot": 1,
+  "applications/luci-app-antiblock/Makefile": 1,
+  "applications/luci-app-apinger/Makefile": 1,
+  "applications/luci-app-aria2/Makefile": 1,
+  "usr/libexec/aria2-call": 1,
+  "applications/luci-app-attendedsysupgrade/Makefile": 1,
+  "etc/uci-defaults/95-luci-app-attendedsysupgrade-housekeeping": 1,
+  "applications/luci-app-babeld/Makefile": 1,
+  "etc/uci-defaults/40_luci-babeld": 1,
+  "applications/luci-app-banip/Makefile": 1,
+  "etc/uci-defaults/95-luci-app-banip-housekeeping": 1,
+  "applications/luci-app-bcp38/Makefile": 1,
+  "applications/luci-app-bmx7/Makefile": 1,
+  "www/cgi-bin/bmx7-info": 1,
+  "applications/luci-app-chrony/Makefile": 1,
+  "applications/luci-app-clamav/Makefile": 1,
+  "applications/luci-app-cloudflared/Makefile": 1,
+  "applications/luci-app-commands/Makefile": 1,
+  "applications/luci-app-coovachilli/Makefile": 1,
+  "applications/luci-app-crowdsec-firewall-bouncer/Makefile": 1,
+  "applications/luci-app-csshnpd/Makefile": 1,
+  "applications/luci-app-dawn/Makefile": 1,
+  "applications/luci-app-dcwapd/Makefile": 1,
+  "applications/luci-app-ddns/Makefile": 1,
+  "applications/luci-app-dockerman/Makefile": 1,
+  "applications/luci-app-dump1090/Makefile": 1,
+  "applications/luci-app-email/Makefile": 1,
+  "applications/luci-app-eoip/Makefile": 1,
+  "applications/luci-app-example/Makefile": 1,
+  "etc/uci-defaults/80_example": 1,
+  "applications/luci-app-filebrowser/Makefile": 1,
+  "applications/luci-app-filemanager/Makefile": 1,
+  "applications/luci-app-firewall/Makefile": 1,
+  "applications/luci-app-frpc/Makefile": 1,
+  "applications/luci-app-frps/Makefile": 1,
+  "applications/luci-app-fwknopd/Makefile": 1,
+  "etc/uci-defaults/40_luci-fwknopd": 1,
+  "applications/luci-app-hd-idle/Makefile": 1,
+  "applications/luci-app-https-dns-proxy/Makefile": 1,
+  "etc/uci-defaults/40_luci-https-dns-proxy": 1,
+  "applications/luci-app-irqbalance/Makefile": 1,
+  "applications/luci-app-keepalived/Makefile": 1,
+  "applications/luci-app-ksmbd/Makefile": 1,
+  "applications/luci-app-ledtrig-rssi/Makefile": 1,
+  "applications/luci-app-ledtrig-switch/Makefile": 1,
+  "applications/luci-app-ledtrig-usbport/Makefile": 1,
+  "applications/luci-app-librespeed/Makefile": 1,
+  "applications/luci-app-libreswan/Makefile": 1,
+  "applications/luci-app-lldpd/Makefile": 1,
+  "applications/luci-app-lorawan-basicstation/Makefile": 1,
+  "applications/luci-app-lxc/Makefile": 1,
+  "etc/config/lxc": 1,
+  "applications/luci-app-minidlna/Makefile": 1,
+  "applications/luci-app-mosquitto/Makefile": 1,
+  "applications/luci-app-mwan3/Makefile": 1,
+  "etc/uci-defaults/60_luci-mwan3": 1,
+  "usr/libexec/luci-mwan3": 1,
+  "applications/luci-app-natmap/Makefile": 1,
+  "applications/luci-app-nextdns/Makefile": 1,
+  "applications/luci-app-nlbwmon/Makefile": 1,
+  "usr/libexec/nlbwmon-action": 1,
+  "applications/luci-app-nut/Makefile": 1,
+  "applications/luci-app-ocserv/Makefile": 1,
+  "applications/luci-app-olsr-services/Makefile": 1,
+  "applications/luci-app-olsr-viz/Makefile": 1,
+  "applications/luci-app-olsr/Makefile": 1,
+  "etc/config/luci_olsr": 1,
+  "applications/luci-app-omcproxy/Makefile": 1,
+  "applications/luci-app-openlist/Makefile": 1,
+  "applications/luci-app-openvpn/Makefile": 1,
+  "etc/config/openvpn_recipes": 1,
+  "applications/luci-app-openwisp/Makefile": 1,
+  "applications/luci-app-p910nd/Makefile": 1,
+  "applications/luci-app-package-manager/Makefile": 1,
+  "usr/libexec/package-manager-call": 1,
+  "applications/luci-app-pagekitec/Makefile": 1,
+  "applications/luci-app-pbr/Makefile": 1,
+  "etc/uci-defaults/40_luci-pbr": 1,
+  "applications/luci-app-privoxy/Makefile": 1,
+  "applications/luci-app-qos/Makefile": 1,
+  "applications/luci-app-radicale3/Makefile": 1,
+  "applications/luci-app-rp-pppoe-server/Makefile": 1,
+  "applications/luci-app-rustdesk-server/Makefile": 1,
+  "etc/config/rustdesk-server": 1,
+  "etc/init.d/rustdesk-server": 1,
+  "etc/uci-defaults/50-luci-rustdesk-server": 1,
+  "usr/libexec/rustdesk-hbbr": 1,
+  "usr/libexec/rustdesk-hbbs": 1,
+  "applications/luci-app-samba4/Makefile": 1,
+  "applications/luci-app-ser2net/Makefile": 1,
+  "applications/luci-app-smartdns/Makefile": 1,
+  "applications/luci-app-snmpd/Makefile": 1,
+  "applications/luci-app-softether/Makefile": 1,
+  "usr/libexec/vpncmd-call": 1,
+  "applications/luci-app-sqm/Makefile": 1,
+  "applications/luci-app-squid/Makefile": 1,
+  "applications/luci-app-sshtunnel/Makefile": 1,
+  "applications/luci-app-statistics/Makefile": 1,
+  "etc/config/luci_statistics": 1,
+  "etc/init.d/luci_statistics": 1,
+  "etc/uci-defaults/40_luci-statistics": 1,
+  "usr/libexec/stat-genconfig": 1,
+  "applications/luci-app-strongswan-swanctl/Makefile": 1,
+  "applications/luci-app-tailscale-community/Makefile": 1,
+  "applications/luci-app-tinyproxy/Makefile": 1,
+  "applications/luci-app-tor/Makefile": 1,
+  "applications/luci-app-transmission/Makefile": 1,
+  "applications/luci-app-travelmate/Makefile": 1,
+  "applications/luci-app-ttyd/Makefile": 1,
+  "applications/luci-app-udpxy/Makefile": 1,
+  "applications/luci-app-uhttpd/Makefile": 1,
+  "applications/luci-app-unbound/Makefile": 1,
+  "applications/luci-app-upnp/Makefile": 1,
+  "applications/luci-app-usteer/Makefile": 1,
+  "applications/luci-app-ustreamer/Makefile": 1,
+  "applications/luci-app-v2raya/Makefile": 1,
+  "applications/luci-app-vnstat2/Makefile": 1,
+  "applications/luci-app-watchcat/Makefile": 1,
+  "applications/luci-app-weechat/Makefile": 1,
+  "applications/luci-app-wifihistory/Makefile": 1,
+  "etc/init.d/wifihistory": 1,
+  "usr/sbin/wifihistory": 1,
+  "applications/luci-app-wifischedule/Makefile": 1,
+  "applications/luci-app-wol/Makefile": 1,
+  "etc/config/luci-wol": 1,
+  "applications/luci-app-xfrpc/Makefile": 1,
+  "applications/luci-app-xinetd/Makefile": 1,
+  "collections/luci-layer2/Makefile": 1,
+  "collections/luci-light/Makefile": 1,
+  "collections/luci-nginx/Makefile": 1,
+  "collections/luci-ssl-openssl/Makefile": 1,
+  "collections/luci-ssl/Makefile": 1,
+  "collections/luci/Makefile": 1,
+  "contrib/package/Makefile": 1,
+  "contrib/package/csstidy": 1,
+  "contrib/package/lucihttp": 1,
+  "contrib/package/ucode-mod-html": 1,
+  "contrib/package/ucode-mod-lua": 1,
+  "libs/luci-lib-base/Makefile": 1,
+  "libs/luci-lib-chartjs/Makefile": 1,
+  "libs/luci-lib-httpclient/Makefile": 1,
+  "libs/luci-lib-httpprotoutils/Makefile": 1,
+  "libs/luci-lib-ip/Makefile": 1,
+  "libs/luci-lib-ip/src": 1,
+  "libs/luci-lib-ipkg/Makefile": 1,
+  "libs/luci-lib-iptparser/Makefile": 1,
+  "libs/luci-lib-json/Makefile": 1,
+  "libs/luci-lib-jsonc/Makefile": 1,
+  "libs/luci-lib-jsonc/src": 1,
+  "libs/luci-lib-nixio/.gitignore": 1,
+  "libs/luci-lib-nixio/LICENSE": 1,
+  "libs/luci-lib-nixio/Makefile": 1,
+  "libs/luci-lib-nixio/NOTICE": 1,
+  "libs/luci-lib-nixio/README": 1,
+  "libs/luci-lib-nixio/src": 1,
+  "libs/luci-lib-px5g/Makefile": 1,
+  "libs/luci-lib-px5g/root": 1,
+  "libs/luci-lib-px5g/src": 1,
+  "libs/luci-lib-uqr/Makefile": 1,
+  "libs/rpcd-mod-luci/Makefile": 1,
+  "libs/rpcd-mod-rad3-enc/Makefile": 1,
+  "libs/rpcd-mod-rad3-enc/files": 1,
+  "libs/rpcd-mod-rrdns/Makefile": 1,
+  "modules/luci-base/Makefile": 1,
+  "modules/luci-base/htdocs": 1,
+  "etc/config/luci": 1,
+  "etc/init.d/ucitrack": 1,
+  "etc/luci-uploads/.placeholder": 1,
+  "usr/share/rpcd": 1,
+  "modules/luci-base/src": 1,
+  "modules/luci-compat/Makefile": 1,
+  "modules/luci-lua-runtime/Makefile": 1,
+  "modules/luci-lua-runtime/src": 1,
+  "modules/luci-mod-admin-full/Makefile": 1,
+  "modules/luci-mod-battstatus/Makefile": 1,
+  "modules/luci-mod-dashboard/Makefile": 1,
+  "etc/config/dashboard": 1,
+  "modules/luci-mod-dsl/Makefile": 1,
+  "modules/luci-mod-network/Makefile": 1,
+  "etc/uci-defaults/50_luci-mod-admin-full": 1,
+  "usr/libexec/luci-peeraddr": 1,
+  "modules/luci-mod-rpc/Makefile": 1,
+  "modules/luci-mod-status/Makefile": 1,
+  "usr/libexec/syslog-wrapper": 1,
+  "modules/luci-mod-status/src": 1,
+  "modules/luci-mod-system/Makefile": 1,
+  "protocols/luci-proto-3g/Makefile": 1,
+  "protocols/luci-proto-autoip/Makefile": 1,
+  "protocols/luci-proto-batman-adv/Makefile": 1,
+  "protocols/luci-proto-external/Makefile": 1,
+  "protocols/luci-proto-gre/Makefile": 1,
+  "protocols/luci-proto-hnet/Makefile": 1,
+  "protocols/luci-proto-ipip/Makefile": 1,
+  "protocols/luci-proto-ipv6/Makefile": 1,
+  "protocols/luci-proto-mbim/Makefile": 1,
+  "protocols/luci-proto-modemmanager/Makefile": 1,
+  "protocols/luci-proto-ncm/Makefile": 1,
+  "protocols/luci-proto-nebula/Makefile": 1,
+  "protocols/luci-proto-openconnect/Makefile": 1,
+  "protocols/luci-proto-openfortivpn/Makefile": 1,
+  "protocols/luci-proto-ppp/Makefile": 1,
+  "protocols/luci-proto-pppossh/Makefile": 1,
+  "protocols/luci-proto-qmi/Makefile": 1,
+  "protocols/luci-proto-relay/Makefile": 1,
+  "protocols/luci-proto-sstp/Makefile": 1,
+  "protocols/luci-proto-unet/Makefile": 1,
+  "protocols/luci-proto-vpnc/Makefile": 1,
+  "protocols/luci-proto-vti/Makefile": 1,
+  "protocols/luci-proto-vxlan/Makefile": 1,
+  "protocols/luci-proto-wireguard/Makefile": 1,
+  "protocols/luci-proto-xfrm/Makefile": 1,
+  "protocols/luci-proto-yggdrasil/Makefile": 1,
+  "themes/luci-theme-bootstrap/Makefile": 1,
+  "etc/uci-defaults/30_luci-theme-bootstrap": 1,
+  "themes/luci-theme-footstrap/LICENSE": 1,
+  "themes/luci-theme-footstrap/Makefile": 1,
+  "etc/config/footstrap": 1,
+  "etc/uci-defaults/30_luci-theme-footstrap": 1,
+  "www/cgi-bin/luci-theme-footstrap-pattern": 1,
+  "themes/luci-theme-material/Makefile": 1,
+  "etc/uci-defaults/30_luci-theme-material": 1,
+  "themes/luci-theme-openwrt-2020/Makefile": 1,
+  "etc/uci-defaults/30_luci-theme-openwrt-2020": 1,
+  "themes/luci-theme-openwrt/Makefile": 1,
+  "etc/uci-defaults/30_luci-theme-openwrt": 1
+ },
+ "exec_dir_non_ucode_ext_records": [
+  {
+   "repo_path": "applications/luci-app-acme/root/usr/libexec/acmesh-dnsinfo.sh",
+   "installed_path": "usr/libexec/acmesh-dnsinfo.sh",
+   "basename": "acmesh-dnsinfo.sh",
+   "ext_class": "other:sh",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "ash",
+   "first_line": "#!/bin/ash",
+   "second_line": "[ ! -d /usr/lib/acme/client/dnsapi/ ] && exit",
+   "guess_lang": "shell",
+   "bytes": 318,
+   "blob_sha1": "3d5b34551ce908b4753c8ed7233b3c3e81b48a0a"
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/root/etc/uci-defaults/40_luci-adblock-fast",
+   "installed_path": "etc/uci-defaults/40_luci-adblock-fast",
+   "basename": "40_luci-adblock-fast",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -rf /var/luci-modulecache/; rm -f /var/luci-indexcache;",
+   "guess_lang": "shell",
+   "bytes": 742,
+   "blob_sha1": "ef86c35544079fa80b29691780a5aa9b1ea23283"
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/root/etc/uci-defaults/95_adblock-fast-api",
+   "installed_path": "etc/uci-defaults/95_adblock-fast-api",
+   "basename": "95_adblock-fast-api",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "# Create adblock-fast-api system user if it doesn't exist",
+   "guess_lang": "shell",
+   "bytes": 1198,
+   "blob_sha1": "d16ecfa7a7fb5ee9bc374bec5ac303268bc96182"
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/root/usr/share/rpcd/ucode/luci.adblock-fast",
+   "installed_path": "usr/share/rpcd/ucode/luci.adblock-fast",
+   "basename": "luci.adblock-fast",
+   "ext_class": "other:adblock-fast",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "// SPDX-License-Identifier: AGPL-3.0-or-later",
+   "second_line": "// Copyright 2023-2026 MOSSDeF, Stan Grishin (stangri@melmac.ca).",
+   "guess_lang": "unknown",
+   "bytes": 23660,
+   "blob_sha1": "f7062814454328a5dd0bdbe7d7e724c410c95ae3"
+  },
+  {
+   "repo_path": "applications/luci-app-adblock/root/etc/uci-defaults/95-luci-app-adblock-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-adblock-housekeeping",
+   "basename": "95-luci-app-adblock-housekeeping",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -f /var/luci-indexcache.*.json",
+   "guess_lang": "shell",
+   "bytes": 104,
+   "blob_sha1": "e6e19f9f258384a1ee9522dabecd2b6af1e0821f"
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/root/etc/uci-defaults/40_luci-advanced-reboot",
+   "installed_path": "etc/uci-defaults/40_luci-advanced-reboot",
+   "basename": "40_luci-advanced-reboot",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -rf /var/luci-modulecache/; rm -f /var/luci-indexcache;",
+   "guess_lang": "shell",
+   "bytes": 127,
+   "blob_sha1": "b42fa5859fb2691e1092d6aad5f3208b2ae4d180"
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/root/usr/share/rpcd/ucode/luci.advanced-reboot",
+   "installed_path": "usr/share/rpcd/ucode/luci.advanced-reboot",
+   "basename": "luci.advanced-reboot",
+   "ext_class": "other:advanced-reboot",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "/* luci.advanced-reboot.uc \u2014 ucode port of luci.advanced-reboot",
+   "second_line": " * Copyright 2025-2026 MOSSDeF, Stan Grishin (stangri@melmac.ca)",
+   "guess_lang": "unknown",
+   "bytes": 21454,
+   "blob_sha1": "f903b6297ea68b43398f5e091e2409f5e162edf7"
+  },
+  {
+   "repo_path": "applications/luci-app-aria2/root/usr/libexec/aria2-call",
+   "installed_path": "usr/libexec/aria2-call",
+   "basename": "aria2-call",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 479,
+   "blob_sha1": "eba7aea5ec0762f4ec9f37268df905252d98ce35"
+  },
+  {
+   "repo_path": "applications/luci-app-attendedsysupgrade/root/etc/uci-defaults/95-luci-app-attendedsysupgrade-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-attendedsysupgrade-housekeeping",
+   "basename": "95-luci-app-attendedsysupgrade-housekeeping",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "check=\"$(uci -q get luci.main.check_for_newer_firmwares)\"",
+   "guess_lang": "shell",
+   "bytes": 348,
+   "blob_sha1": "5ad127b82004fad91ff7c1da12a59611bb9c7721"
+  },
+  {
+   "repo_path": "applications/luci-app-babeld/root/etc/uci-defaults/40_luci-babeld",
+   "installed_path": "etc/uci-defaults/40_luci-babeld",
+   "basename": "40_luci-babeld",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 69,
+   "blob_sha1": "c9b223eec91da49d7d314c861cae2ecb4d731cda"
+  },
+  {
+   "repo_path": "applications/luci-app-banip/root/etc/uci-defaults/95-luci-app-banip-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-banip-housekeeping",
+   "basename": "95-luci-app-banip-housekeeping",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -f /var/luci-indexcache.*.json",
+   "guess_lang": "shell",
+   "bytes": 104,
+   "blob_sha1": "e6e19f9f258384a1ee9522dabecd2b6af1e0821f"
+  },
+  {
+   "repo_path": "applications/luci-app-bmx7/root/www/cgi-bin/bmx7-info",
+   "installed_path": "www/cgi-bin/bmx7-info",
+   "basename": "bmx7-info",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "#    Copyright \u00a9 2011 Pau Escrich",
+   "guess_lang": "shell",
+   "bytes": 3446,
+   "blob_sha1": "c65aae048f0d7d7dda54d9c8a98496a78970f726"
+  },
+  {
+   "repo_path": "applications/luci-app-example/root/etc/uci-defaults/80_example",
+   "installed_path": "etc/uci-defaults/80_example",
+   "basename": "80_example",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 294,
+   "blob_sha1": "aad59eb845c53cf30cad9d3d3c2a86c543ebed9c"
+  },
+  {
+   "repo_path": "applications/luci-app-fwknopd/root/etc/uci-defaults/40_luci-fwknopd",
+   "installed_path": "etc/uci-defaults/40_luci-fwknopd",
+   "basename": "40_luci-fwknopd",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "#-- Copyright 2015 Jonathan Bennett <jbennett@incomsystems.biz>",
+   "guess_lang": "shell",
+   "bytes": 422,
+   "blob_sha1": "5fed1889daec82369f5937a249680e26adc0433d"
+  },
+  {
+   "repo_path": "applications/luci-app-https-dns-proxy/root/etc/uci-defaults/40_luci-https-dns-proxy",
+   "installed_path": "etc/uci-defaults/40_luci-https-dns-proxy",
+   "basename": "40_luci-https-dns-proxy",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -rf /var/luci-modulecache/; rm -f /var/luci-indexcache;",
+   "guess_lang": "shell",
+   "bytes": 127,
+   "blob_sha1": "b42fa5859fb2691e1092d6aad5f3208b2ae4d180"
+  },
+  {
+   "repo_path": "applications/luci-app-https-dns-proxy/root/usr/libexec/rpcd/luci.https-dns-proxy",
+   "installed_path": "usr/libexec/rpcd/luci.https-dns-proxy",
+   "basename": "luci.https-dns-proxy",
+   "ext_class": "other:https-dns-proxy",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "# Copyright 2023 MOSSDeF, Stan Grishin (stangri@melmac.ca)",
+   "guess_lang": "shell",
+   "bytes": 4839,
+   "blob_sha1": "01095270c273564b0989a0bcb0dc0a6053a9a3f6"
+  },
+  {
+   "repo_path": "applications/luci-app-lldpd/root/usr/share/rpcd/ucode/luci.lldpd",
+   "installed_path": "usr/share/rpcd/ucode/luci.lldpd",
+   "basename": "luci.lldpd",
+   "ext_class": "other:lldpd",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "'use strict';",
+   "second_line": "",
+   "guess_lang": "unknown",
+   "bytes": 451,
+   "blob_sha1": "3774e222cec2f43f73edb6fb07978dab14ed6d36"
+  },
+  {
+   "repo_path": "applications/luci-app-mwan3/root/etc/uci-defaults/60_luci-mwan3",
+   "installed_path": "etc/uci-defaults/60_luci-mwan3",
+   "basename": "60_luci-mwan3",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 229,
+   "blob_sha1": "414146b5e65d3c580aff395691efe7ac214ebb47"
+  },
+  {
+   "repo_path": "applications/luci-app-mwan3/root/usr/libexec/luci-mwan3",
+   "installed_path": "usr/libexec/luci-mwan3",
+   "basename": "luci-mwan3",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "#",
+   "guess_lang": "shell",
+   "bytes": 3613,
+   "blob_sha1": "8db3e4723fc980d82bce78031f3cd1f68ec5accb"
+  },
+  {
+   "repo_path": "applications/luci-app-nlbwmon/root/usr/libexec/nlbwmon-action",
+   "installed_path": "usr/libexec/nlbwmon-action",
+   "basename": "nlbwmon-action",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 2266,
+   "blob_sha1": "89e51776efe351fb5641c394f51125fd3a8987d1"
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-services/root/usr/libexec/rpcd/olsr-services",
+   "installed_path": "usr/libexec/rpcd/olsr-services",
+   "basename": "olsr-services",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 1053,
+   "blob_sha1": "915329b32792475e3b12e49d911f96afde396aeb"
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-viz/root/usr/libexec/rpcd/olsrvizinfo",
+   "installed_path": "usr/libexec/rpcd/olsrvizinfo",
+   "basename": "olsrvizinfo",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": ". /usr/share/libubox/jshn.sh",
+   "guess_lang": "shell",
+   "bytes": 1378,
+   "blob_sha1": "88ee5a85b46899601218c2e1b6043b8c5baee1ea"
+  },
+  {
+   "repo_path": "applications/luci-app-olsr/root/usr/libexec/rpcd/olsrinfo",
+   "installed_path": "usr/libexec/rpcd/olsrinfo",
+   "basename": "olsrinfo",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": ". /usr/share/libubox/jshn.sh",
+   "guess_lang": "shell",
+   "bytes": 1719,
+   "blob_sha1": "7463a15b7f81043637128e77cf47e349a25b5f71"
+  },
+  {
+   "repo_path": "applications/luci-app-package-manager/root/usr/libexec/package-manager-call",
+   "installed_path": "usr/libexec/package-manager-call",
+   "basename": "package-manager-call",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 2542,
+   "blob_sha1": "b641483e50ee86afc4ef4a7a959d01e8e93536f1"
+  },
+  {
+   "repo_path": "applications/luci-app-pbr/root/etc/uci-defaults/40_luci-pbr",
+   "installed_path": "etc/uci-defaults/40_luci-pbr",
+   "basename": "40_luci-pbr",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "rm -rf /var/luci-modulecache/; rm -f /var/luci-indexcache;",
+   "guess_lang": "shell",
+   "bytes": 128,
+   "blob_sha1": "080086891a6e00781a0e1f009650ab9a2a601e7e"
+  },
+  {
+   "repo_path": "applications/luci-app-pbr/root/usr/libexec/rpcd/luci.pbr",
+   "installed_path": "usr/libexec/rpcd/luci.pbr",
+   "basename": "luci.pbr",
+   "ext_class": "other:pbr",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "# Copyright 2022 Stan Grishin (stangri@melmac.ca)",
+   "guess_lang": "shell",
+   "bytes": 7761,
+   "blob_sha1": "120cc45798c0313570b01184132a2cbb345e98e6"
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/etc/init.d/rustdesk-server",
+   "installed_path": "etc/init.d/rustdesk-server",
+   "basename": "rustdesk-server",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh /etc/rc.common",
+   "second_line": "# shellcheck disable=SC2034,SC2154",
+   "guess_lang": "shell",
+   "bytes": 4364,
+   "blob_sha1": "eaaf9cfe84734229a848d46aaa5d29bea388e7c6"
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/etc/uci-defaults/50-luci-rustdesk-server",
+   "installed_path": "etc/uci-defaults/50-luci-rustdesk-server",
+   "basename": "50-luci-rustdesk-server",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 352,
+   "blob_sha1": "c91c840c37f0d4dd8eea01788b39bcc6c5cb93a1"
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/usr/libexec/rustdesk-hbbr",
+   "installed_path": "usr/libexec/rustdesk-hbbr",
+   "basename": "rustdesk-hbbr",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/usr/bin/env sh",
+   "second_line": "# Wrapper script for hbbr (RustDesk Relay server)",
+   "guess_lang": "shell",
+   "bytes": 378,
+   "blob_sha1": "5a14f6017cbb79b9674bcbe4b9f0d3d345c95534"
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/usr/libexec/rustdesk-hbbs",
+   "installed_path": "usr/libexec/rustdesk-hbbs",
+   "basename": "rustdesk-hbbs",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/usr/bin/env sh",
+   "second_line": "# Wrapper script for hbbs (RustDesk ID/Rendezvous server)",
+   "guess_lang": "shell",
+   "bytes": 378,
+   "blob_sha1": "ca61a470730e9ed97651a3af0e4834c7abedb1c2"
+  },
+  {
+   "repo_path": "applications/luci-app-softether/root/usr/libexec/vpncmd-call",
+   "installed_path": "usr/libexec/vpncmd-call",
+   "basename": "vpncmd-call",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 913,
+   "blob_sha1": "3d671dce4c819107cdcf9230775265a4224291cc"
+  },
+  {
+   "repo_path": "applications/luci-app-squid/root/usr/libexec/rpcd/luci.squid",
+   "installed_path": "usr/libexec/rpcd/luci.squid",
+   "basename": "luci.squid",
+   "ext_class": "other:squid",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 699,
+   "blob_sha1": "040591ff4b7a8c7b331bdb82bfa7bcb46745e8d9"
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/etc/init.d/luci_statistics",
+   "installed_path": "etc/init.d/luci_statistics",
+   "basename": "luci_statistics",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh /etc/rc.common",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 5278,
+   "blob_sha1": "20acf70019ed2232c90e00a22714cb359ffb587b"
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/etc/uci-defaults/40_luci-statistics",
+   "installed_path": "etc/uci-defaults/40_luci-statistics",
+   "basename": "40_luci-statistics",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 221,
+   "blob_sha1": "b2394220b436c5ccf7c98577c2723a8088b0a885"
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/usr/libexec/stat-genconfig",
+   "installed_path": "usr/libexec/stat-genconfig",
+   "basename": "stat-genconfig",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "ucode",
+   "shebang_interp": "/usr/bin/env ucode",
+   "first_line": "#!/usr/bin/env ucode",
+   "second_line": "/*",
+   "guess_lang": "other(env ucode)",
+   "bytes": 6895,
+   "blob_sha1": "68c9b09e889356ce3e678f2789f608e270208d1e"
+  },
+  {
+   "repo_path": "applications/luci-app-upnp/root/usr/share/rpcd/ucode/luci.upnp",
+   "installed_path": "usr/share/rpcd/ucode/luci.upnp",
+   "basename": "luci.upnp",
+   "ext_class": "other:upnp",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "// Copyright 2022 Jo-Philipp Wich <jo@mein.io>",
+   "second_line": "// Licensed to the public under the Apache License 2.0.",
+   "guess_lang": "unknown",
+   "bytes": 3330,
+   "blob_sha1": "f72b57b7ba84188b9b78854bf7ad0711394a0045"
+  },
+  {
+   "repo_path": "applications/luci-app-wifihistory/root/etc/init.d/wifihistory",
+   "installed_path": "etc/init.d/wifihistory",
+   "basename": "wifihistory",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh /etc/rc.common",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 460,
+   "blob_sha1": "2811c68422e5d4e934c302a0cfe9a7c60fa70279"
+  },
+  {
+   "repo_path": "applications/luci-app-wifihistory/root/usr/sbin/wifihistory",
+   "installed_path": "usr/sbin/wifihistory",
+   "basename": "wifihistory",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "ucode",
+   "shebang_interp": "/usr/bin/env ucode",
+   "first_line": "#!/usr/bin/env ucode",
+   "second_line": "",
+   "guess_lang": "other(env ucode)",
+   "bytes": 2398,
+   "blob_sha1": "c0cfcd2a6fdddba2a5b52cd798a979b851489b08"
+  },
+  {
+   "repo_path": "applications/luci-app-wol/root/usr/share/rpcd/ucode/luci.wol",
+   "installed_path": "usr/share/rpcd/ucode/luci.wol",
+   "basename": "luci.wol",
+   "ext_class": "other:wol",
+   "rpcd_ucode_dir": true,
+   "shebang": "ucode",
+   "shebang_interp": "/usr/bin/ucode",
+   "first_line": "#!/usr/bin/ucode",
+   "second_line": "",
+   "guess_lang": "ucode",
+   "bytes": 1074,
+   "blob_sha1": "fd9e9f0485ab6baec96ae089caf1089a6d471c99"
+  },
+  {
+   "repo_path": "modules/luci-base/root/etc/init.d/ucitrack",
+   "installed_path": "etc/init.d/ucitrack",
+   "basename": "ucitrack",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh /etc/rc.common",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 1582,
+   "blob_sha1": "651a9b457525074366cf50f5533468f8a56b7132"
+  },
+  {
+   "repo_path": "modules/luci-base/root/usr/share/rpcd/ucode/luci",
+   "installed_path": "usr/share/rpcd/ucode/luci",
+   "basename": "luci",
+   "ext_class": "none",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "// Copyright 2022 Jo-Philipp Wich <jo@mein.io>",
+   "second_line": "// Licensed to the public under the Apache License 2.0.",
+   "guess_lang": "unknown",
+   "bytes": 16161,
+   "blob_sha1": "64caf75c08bc0fa54520a0ef262dfd6f339dc89e"
+  },
+  {
+   "repo_path": "modules/luci-mod-battstatus/root/usr/libexec/rpcd/luci.battstatus",
+   "installed_path": "usr/libexec/rpcd/luci.battstatus",
+   "basename": "luci.battstatus",
+   "ext_class": "other:battstatus",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 1070,
+   "blob_sha1": "5bec3f1f3e6e61f8eaf294f0da3f71745a1028c5"
+  },
+  {
+   "repo_path": "modules/luci-mod-dashboard/root/usr/share/rpcd/ucode/luci.dashboard",
+   "installed_path": "usr/share/rpcd/ucode/luci.dashboard",
+   "basename": "luci.dashboard",
+   "ext_class": "other:dashboard",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "'use strict';",
+   "second_line": "",
+   "guess_lang": "unknown",
+   "bytes": 1823,
+   "blob_sha1": "d87679d9b0273fdf2f682e7e58092a29f8d3cc90"
+  },
+  {
+   "repo_path": "modules/luci-mod-network/root/etc/uci-defaults/50_luci-mod-admin-full",
+   "installed_path": "etc/uci-defaults/50_luci-mod-admin-full",
+   "basename": "50_luci-mod-admin-full",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 461,
+   "blob_sha1": "140c8329977d09c1406c97a46afe60b89f8066dc"
+  },
+  {
+   "repo_path": "modules/luci-mod-network/root/usr/libexec/luci-peeraddr",
+   "installed_path": "usr/libexec/luci-peeraddr",
+   "basename": "luci-peeraddr",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 1365,
+   "blob_sha1": "84a0158fd540f771f868412d2860c10a6c59b105"
+  },
+  {
+   "repo_path": "modules/luci-mod-status/root/usr/libexec/syslog-wrapper",
+   "installed_path": "usr/libexec/syslog-wrapper",
+   "basename": "syslog-wrapper",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 267,
+   "blob_sha1": "75af83107808cebdda972e1810c01eedeb01439c"
+  },
+  {
+   "repo_path": "protocols/luci-proto-openconnect/root/usr/share/rpcd/ucode/luci.openconnect",
+   "installed_path": "usr/share/rpcd/ucode/luci.openconnect",
+   "basename": "luci.openconnect",
+   "ext_class": "other:openconnect",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "'use strict';",
+   "second_line": "",
+   "guess_lang": "unknown",
+   "bytes": 1701,
+   "blob_sha1": "1bc13a17068aaba4f30e58e3c76d9e7ca955c931"
+  },
+  {
+   "repo_path": "protocols/luci-proto-openfortivpn/root/usr/share/rpcd/ucode/luci.openfortivpn",
+   "installed_path": "usr/share/rpcd/ucode/luci.openfortivpn",
+   "basename": "luci.openfortivpn",
+   "ext_class": "other:openfortivpn",
+   "rpcd_ucode_dir": true,
+   "shebang": "ucode",
+   "shebang_interp": "/usr/bin/env ucode",
+   "first_line": "#!/usr/bin/env ucode",
+   "second_line": "",
+   "guess_lang": "other(env ucode)",
+   "bytes": 2500,
+   "blob_sha1": "8588f7453288ff47159b6d7859a8286b73cf3e7f"
+  },
+  {
+   "repo_path": "protocols/luci-proto-wireguard/root/usr/share/rpcd/ucode/luci.wireguard",
+   "installed_path": "usr/share/rpcd/ucode/luci.wireguard",
+   "basename": "luci.wireguard",
+   "ext_class": "other:wireguard",
+   "rpcd_ucode_dir": true,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "// Copyright 2022 Jo-Philipp Wich <jo@mein.io>",
+   "second_line": "// Licensed to the public under the Apache License 2.0.",
+   "guess_lang": "unknown",
+   "bytes": 3116,
+   "blob_sha1": "b8e20daf94c2d4fa5d133c227f8882dd0b23eb2e"
+  },
+  {
+   "repo_path": "protocols/luci-proto-yggdrasil/root/usr/libexec/rpcd/luci.yggdrasil",
+   "installed_path": "usr/libexec/rpcd/luci.yggdrasil",
+   "basename": "luci.yggdrasil",
+   "ext_class": "other:yggdrasil",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 713,
+   "blob_sha1": "35d6627be7b19ecfc5e24ebda52971f961949eae"
+  },
+  {
+   "repo_path": "protocols/luci-proto-yggdrasil/root/usr/libexec/rpcd/luci.yggdrasil-jumper",
+   "installed_path": "usr/libexec/rpcd/luci.yggdrasil-jumper",
+   "basename": "luci.yggdrasil-jumper",
+   "ext_class": "other:yggdrasil-jumper",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 791,
+   "blob_sha1": "62c35b0e282a60884d6e520759a54c5ab4f87292"
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/root/etc/uci-defaults/30_luci-theme-bootstrap",
+   "installed_path": "etc/uci-defaults/30_luci-theme-bootstrap",
+   "basename": "30_luci-theme-bootstrap",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 483,
+   "blob_sha1": "f83d84702a1c21e883a1782ba4508d4261d14e18"
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap-dark",
+   "installed_path": "usr/share/ucode/luci/template/themes/bootstrap-dark",
+   "basename": "bootstrap-dark",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "bootstrap",
+   "second_line": "",
+   "guess_lang": "unknown",
+   "bytes": 9,
+   "blob_sha1": "ac7bcbbf37b1b7f6e3ac6402a29f844f6de1ca43"
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap-light",
+   "installed_path": "usr/share/ucode/luci/template/themes/bootstrap-light",
+   "basename": "bootstrap-light",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "none",
+   "shebang_interp": "",
+   "first_line": "bootstrap",
+   "second_line": "",
+   "guess_lang": "unknown",
+   "bytes": 9,
+   "blob_sha1": "ac7bcbbf37b1b7f6e3ac6402a29f844f6de1ca43"
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/etc/uci-defaults/30_luci-theme-footstrap",
+   "installed_path": "etc/uci-defaults/30_luci-theme-footstrap",
+   "basename": "30_luci-theme-footstrap",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 2617,
+   "blob_sha1": "b0ad937691c7d638043aa9dca56ba46254e42cae"
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/www/cgi-bin/luci-theme-footstrap-pattern",
+   "installed_path": "www/cgi-bin/luci-theme-footstrap-pattern",
+   "basename": "luci-theme-footstrap-pattern",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "# Serves the admin-uploaded wallpaper pattern with headers a browser will not execute: opened",
+   "guess_lang": "shell",
+   "bytes": 2325,
+   "blob_sha1": "497c5fe8571b39f686ccc48f2d7a558ec0ec0655"
+  },
+  {
+   "repo_path": "themes/luci-theme-material/root/etc/uci-defaults/30_luci-theme-material",
+   "installed_path": "etc/uci-defaults/30_luci-theme-material",
+   "basename": "30_luci-theme-material",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 243,
+   "blob_sha1": "7f07239ec0aa3601f2fced8c250ce8abd433fdf9"
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt-2020/root/etc/uci-defaults/30_luci-theme-openwrt-2020",
+   "installed_path": "etc/uci-defaults/30_luci-theme-openwrt-2020",
+   "basename": "30_luci-theme-openwrt-2020",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 255,
+   "blob_sha1": "7c49acfda9e49ee50b037f623ba10554cbe1972a"
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt/root/etc/uci-defaults/30_luci-theme-openwrt",
+   "installed_path": "etc/uci-defaults/30_luci-theme-openwrt",
+   "basename": "30_luci-theme-openwrt",
+   "ext_class": "none",
+   "rpcd_ucode_dir": false,
+   "shebang": "other",
+   "shebang_interp": "sh",
+   "first_line": "#!/bin/sh",
+   "second_line": "",
+   "guess_lang": "shell",
+   "bytes": 247,
+   "blob_sha1": "7ee8c193d79b9b91cd9827695340ce9cd4f7e653"
+  }
+ ],
+ "counts": {
+  "surveyed_non_ucode_ext_in_exec_dirs": 59,
+  "shebang_other": 45,
+  "shebang_none": 10,
+  "rpcd_dir_files": 10,
+  "rpcd_dir_shebang_none": 8,
+  "no_shebang": 10,
+  "rpcd_dir_no_shebang": 8,
+  "shebang_ucode": 4,
+  "rpcd_dir_shebang_ucode": 2
+ },
+ "extensionless_all": [
+  {
+   "repo_path": ".gitignore",
+   "installed_path": ".gitignore",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "LICENSE",
+   "installed_path": "LICENSE",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "NOTICE",
+   "installed_path": "NOTICE",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-acl/Makefile",
+   "installed_path": "applications/luci-app-acl/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-acme/Makefile",
+   "installed_path": "applications/luci-app-acme/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/Makefile",
+   "installed_path": "applications/luci-app-adblock-fast/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/root/etc/uci-defaults/40_luci-adblock-fast",
+   "installed_path": "etc/uci-defaults/40_luci-adblock-fast",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-adblock-fast/root/etc/uci-defaults/95_adblock-fast-api",
+   "installed_path": "etc/uci-defaults/95_adblock-fast-api",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-adblock/Makefile",
+   "installed_path": "applications/luci-app-adblock/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-adblock/root/etc/uci-defaults/95-luci-app-adblock-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-adblock-housekeeping",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-adguardhome/Makefile",
+   "installed_path": "applications/luci-app-adguardhome/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/Makefile",
+   "installed_path": "applications/luci-app-advanced-reboot/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/root/etc/uci-defaults/40_luci-advanced-reboot",
+   "installed_path": "etc/uci-defaults/40_luci-advanced-reboot",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/01_no_board_name",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/01_no_board_name",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/02_no_device_match",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/02_no_device_match",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/03_invalid_boot_arg",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/03_invalid_boot_arg",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/04_partition_not_found",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/01_error_handling/04_partition_not_found",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/01_linksys_e7350",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/01_linksys_e7350",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/02_zyxel_nbg6817",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/02_zyxel_nbg6817",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/03_zyxel_wsm20",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/02_obtain_device_info/03_zyxel_wsm20",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/01_linksys_e7350_switch",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/01_linksys_e7350_switch",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/02_set_env_failure",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/02_set_env_failure",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/03_zyxel_wsm20_switch",
+   "installed_path": "applications/luci-app-advanced-reboot/tests/03_boot_partition/03_zyxel_wsm20_switch",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-antiblock/Makefile",
+   "installed_path": "applications/luci-app-antiblock/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-apinger/Makefile",
+   "installed_path": "applications/luci-app-apinger/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-aria2/Makefile",
+   "installed_path": "applications/luci-app-aria2/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-aria2/root/usr/libexec/aria2-call",
+   "installed_path": "usr/libexec/aria2-call",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-attendedsysupgrade/Makefile",
+   "installed_path": "applications/luci-app-attendedsysupgrade/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-attendedsysupgrade/root/etc/uci-defaults/95-luci-app-attendedsysupgrade-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-attendedsysupgrade-housekeeping",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-babeld/Makefile",
+   "installed_path": "applications/luci-app-babeld/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-babeld/root/etc/uci-defaults/40_luci-babeld",
+   "installed_path": "etc/uci-defaults/40_luci-babeld",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-banip/Makefile",
+   "installed_path": "applications/luci-app-banip/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-banip/root/etc/uci-defaults/95-luci-app-banip-housekeeping",
+   "installed_path": "etc/uci-defaults/95-luci-app-banip-housekeeping",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-bcp38/Makefile",
+   "installed_path": "applications/luci-app-bcp38/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-bmx7/Makefile",
+   "installed_path": "applications/luci-app-bmx7/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-bmx7/root/www/cgi-bin/bmx7-info",
+   "installed_path": "www/cgi-bin/bmx7-info",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-chrony/Makefile",
+   "installed_path": "applications/luci-app-chrony/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-clamav/Makefile",
+   "installed_path": "applications/luci-app-clamav/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-cloudflared/Makefile",
+   "installed_path": "applications/luci-app-cloudflared/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-commands/Makefile",
+   "installed_path": "applications/luci-app-commands/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-coovachilli/Makefile",
+   "installed_path": "applications/luci-app-coovachilli/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-crowdsec-firewall-bouncer/Makefile",
+   "installed_path": "applications/luci-app-crowdsec-firewall-bouncer/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-csshnpd/Makefile",
+   "installed_path": "applications/luci-app-csshnpd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-dawn/Makefile",
+   "installed_path": "applications/luci-app-dawn/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-dcwapd/Makefile",
+   "installed_path": "applications/luci-app-dcwapd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ddns/Makefile",
+   "installed_path": "applications/luci-app-ddns/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-dockerman/Makefile",
+   "installed_path": "applications/luci-app-dockerman/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-dump1090/Makefile",
+   "installed_path": "applications/luci-app-dump1090/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-email/Makefile",
+   "installed_path": "applications/luci-app-email/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-eoip/Makefile",
+   "installed_path": "applications/luci-app-eoip/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-example/Makefile",
+   "installed_path": "applications/luci-app-example/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-example/root/etc/uci-defaults/80_example",
+   "installed_path": "etc/uci-defaults/80_example",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-filebrowser/Makefile",
+   "installed_path": "applications/luci-app-filebrowser/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-filemanager/Makefile",
+   "installed_path": "applications/luci-app-filemanager/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-firewall/Makefile",
+   "installed_path": "applications/luci-app-firewall/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-frpc/Makefile",
+   "installed_path": "applications/luci-app-frpc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-frps/Makefile",
+   "installed_path": "applications/luci-app-frps/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-fwknopd/Makefile",
+   "installed_path": "applications/luci-app-fwknopd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-fwknopd/root/etc/uci-defaults/40_luci-fwknopd",
+   "installed_path": "etc/uci-defaults/40_luci-fwknopd",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-hd-idle/Makefile",
+   "installed_path": "applications/luci-app-hd-idle/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-https-dns-proxy/Makefile",
+   "installed_path": "applications/luci-app-https-dns-proxy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-https-dns-proxy/root/etc/uci-defaults/40_luci-https-dns-proxy",
+   "installed_path": "etc/uci-defaults/40_luci-https-dns-proxy",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-irqbalance/Makefile",
+   "installed_path": "applications/luci-app-irqbalance/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-keepalived/Makefile",
+   "installed_path": "applications/luci-app-keepalived/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ksmbd/Makefile",
+   "installed_path": "applications/luci-app-ksmbd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ledtrig-rssi/Makefile",
+   "installed_path": "applications/luci-app-ledtrig-rssi/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ledtrig-switch/Makefile",
+   "installed_path": "applications/luci-app-ledtrig-switch/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ledtrig-usbport/Makefile",
+   "installed_path": "applications/luci-app-ledtrig-usbport/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-librespeed/Makefile",
+   "installed_path": "applications/luci-app-librespeed/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-libreswan/Makefile",
+   "installed_path": "applications/luci-app-libreswan/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-lldpd/Makefile",
+   "installed_path": "applications/luci-app-lldpd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-lorawan-basicstation/Makefile",
+   "installed_path": "applications/luci-app-lorawan-basicstation/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-lxc/Makefile",
+   "installed_path": "applications/luci-app-lxc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-lxc/root/etc/config/lxc",
+   "installed_path": "etc/config/lxc",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-minidlna/Makefile",
+   "installed_path": "applications/luci-app-minidlna/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-mosquitto/Makefile",
+   "installed_path": "applications/luci-app-mosquitto/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-mwan3/Makefile",
+   "installed_path": "applications/luci-app-mwan3/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-mwan3/root/etc/uci-defaults/60_luci-mwan3",
+   "installed_path": "etc/uci-defaults/60_luci-mwan3",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-mwan3/root/usr/libexec/luci-mwan3",
+   "installed_path": "usr/libexec/luci-mwan3",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-natmap/Makefile",
+   "installed_path": "applications/luci-app-natmap/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-nextdns/Makefile",
+   "installed_path": "applications/luci-app-nextdns/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-nlbwmon/Makefile",
+   "installed_path": "applications/luci-app-nlbwmon/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-nlbwmon/root/usr/libexec/nlbwmon-action",
+   "installed_path": "usr/libexec/nlbwmon-action",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-nut/Makefile",
+   "installed_path": "applications/luci-app-nut/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ocserv/Makefile",
+   "installed_path": "applications/luci-app-ocserv/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-services/Makefile",
+   "installed_path": "applications/luci-app-olsr-services/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-services/root/usr/libexec/rpcd/olsr-services",
+   "installed_path": "usr/libexec/rpcd/olsr-services",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-viz/Makefile",
+   "installed_path": "applications/luci-app-olsr-viz/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-olsr-viz/root/usr/libexec/rpcd/olsrvizinfo",
+   "installed_path": "usr/libexec/rpcd/olsrvizinfo",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-olsr/Makefile",
+   "installed_path": "applications/luci-app-olsr/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-olsr/root/etc/config/luci_olsr",
+   "installed_path": "etc/config/luci_olsr",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-olsr/root/usr/libexec/rpcd/olsrinfo",
+   "installed_path": "usr/libexec/rpcd/olsrinfo",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-omcproxy/Makefile",
+   "installed_path": "applications/luci-app-omcproxy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-openlist/Makefile",
+   "installed_path": "applications/luci-app-openlist/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-openvpn/Makefile",
+   "installed_path": "applications/luci-app-openvpn/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-openvpn/root/etc/config/openvpn_recipes",
+   "installed_path": "etc/config/openvpn_recipes",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-openwisp/Makefile",
+   "installed_path": "applications/luci-app-openwisp/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-p910nd/Makefile",
+   "installed_path": "applications/luci-app-p910nd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-package-manager/Makefile",
+   "installed_path": "applications/luci-app-package-manager/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-package-manager/root/usr/libexec/package-manager-call",
+   "installed_path": "usr/libexec/package-manager-call",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-pagekitec/Makefile",
+   "installed_path": "applications/luci-app-pagekitec/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-pbr/Makefile",
+   "installed_path": "applications/luci-app-pbr/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-pbr/root/etc/uci-defaults/40_luci-pbr",
+   "installed_path": "etc/uci-defaults/40_luci-pbr",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-privoxy/Makefile",
+   "installed_path": "applications/luci-app-privoxy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-qos/Makefile",
+   "installed_path": "applications/luci-app-qos/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-radicale3/Makefile",
+   "installed_path": "applications/luci-app-radicale3/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-rp-pppoe-server/Makefile",
+   "installed_path": "applications/luci-app-rp-pppoe-server/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/Makefile",
+   "installed_path": "applications/luci-app-rustdesk-server/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/etc/config/rustdesk-server",
+   "installed_path": "etc/config/rustdesk-server",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/etc/init.d/rustdesk-server",
+   "installed_path": "etc/init.d/rustdesk-server",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/etc/uci-defaults/50-luci-rustdesk-server",
+   "installed_path": "etc/uci-defaults/50-luci-rustdesk-server",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/lib/upgrade/keep.d/rustdesk-server",
+   "installed_path": "lib/upgrade/keep.d/rustdesk-server",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/usr/libexec/rustdesk-hbbr",
+   "installed_path": "usr/libexec/rustdesk-hbbr",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-rustdesk-server/root/usr/libexec/rustdesk-hbbs",
+   "installed_path": "usr/libexec/rustdesk-hbbs",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-samba4/Makefile",
+   "installed_path": "applications/luci-app-samba4/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ser2net/Makefile",
+   "installed_path": "applications/luci-app-ser2net/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-smartdns/Makefile",
+   "installed_path": "applications/luci-app-smartdns/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-snmpd/Makefile",
+   "installed_path": "applications/luci-app-snmpd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-softether/Makefile",
+   "installed_path": "applications/luci-app-softether/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-softether/root/usr/libexec/vpncmd-call",
+   "installed_path": "usr/libexec/vpncmd-call",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-sqm/Makefile",
+   "installed_path": "applications/luci-app-sqm/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-squid/Makefile",
+   "installed_path": "applications/luci-app-squid/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-sshtunnel/Makefile",
+   "installed_path": "applications/luci-app-sshtunnel/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/Makefile",
+   "installed_path": "applications/luci-app-statistics/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/etc/config/luci_statistics",
+   "installed_path": "etc/config/luci_statistics",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/etc/init.d/luci_statistics",
+   "installed_path": "etc/init.d/luci_statistics",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/etc/uci-defaults/40_luci-statistics",
+   "installed_path": "etc/uci-defaults/40_luci-statistics",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-statistics/root/usr/libexec/stat-genconfig",
+   "installed_path": "usr/libexec/stat-genconfig",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-strongswan-swanctl/Makefile",
+   "installed_path": "applications/luci-app-strongswan-swanctl/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-tailscale-community/Makefile",
+   "installed_path": "applications/luci-app-tailscale-community/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-tinyproxy/Makefile",
+   "installed_path": "applications/luci-app-tinyproxy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-tor/Makefile",
+   "installed_path": "applications/luci-app-tor/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-transmission/Makefile",
+   "installed_path": "applications/luci-app-transmission/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-travelmate/Makefile",
+   "installed_path": "applications/luci-app-travelmate/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ttyd/Makefile",
+   "installed_path": "applications/luci-app-ttyd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-udpxy/Makefile",
+   "installed_path": "applications/luci-app-udpxy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-uhttpd/Makefile",
+   "installed_path": "applications/luci-app-uhttpd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-unbound/Makefile",
+   "installed_path": "applications/luci-app-unbound/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-upnp/Makefile",
+   "installed_path": "applications/luci-app-upnp/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-usteer/Makefile",
+   "installed_path": "applications/luci-app-usteer/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-ustreamer/Makefile",
+   "installed_path": "applications/luci-app-ustreamer/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-v2raya/Makefile",
+   "installed_path": "applications/luci-app-v2raya/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-vnstat2/Makefile",
+   "installed_path": "applications/luci-app-vnstat2/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-watchcat/Makefile",
+   "installed_path": "applications/luci-app-watchcat/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-weechat/Makefile",
+   "installed_path": "applications/luci-app-weechat/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-wifihistory/Makefile",
+   "installed_path": "applications/luci-app-wifihistory/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-wifihistory/root/etc/init.d/wifihistory",
+   "installed_path": "etc/init.d/wifihistory",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-wifihistory/root/usr/sbin/wifihistory",
+   "installed_path": "usr/sbin/wifihistory",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "applications/luci-app-wifischedule/Makefile",
+   "installed_path": "applications/luci-app-wifischedule/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-wol/Makefile",
+   "installed_path": "applications/luci-app-wol/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-wol/root/etc/config/luci-wol",
+   "installed_path": "etc/config/luci-wol",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-xfrpc/Makefile",
+   "installed_path": "applications/luci-app-xfrpc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "applications/luci-app-xinetd/Makefile",
+   "installed_path": "applications/luci-app-xinetd/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci-layer2/Makefile",
+   "installed_path": "collections/luci-layer2/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci-light/Makefile",
+   "installed_path": "collections/luci-light/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci-nginx/Makefile",
+   "installed_path": "collections/luci-nginx/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci-ssl-openssl/Makefile",
+   "installed_path": "collections/luci-ssl-openssl/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci-ssl/Makefile",
+   "installed_path": "collections/luci-ssl/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "collections/luci/Makefile",
+   "installed_path": "collections/luci/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "contrib/package/Makefile",
+   "installed_path": "contrib/package/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "contrib/package/csstidy/Makefile",
+   "installed_path": "contrib/package/csstidy/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "contrib/package/lucihttp/Makefile",
+   "installed_path": "contrib/package/lucihttp/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "contrib/package/ucode-mod-html/Makefile",
+   "installed_path": "contrib/package/ucode-mod-html/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "contrib/package/ucode-mod-lua/Makefile",
+   "installed_path": "contrib/package/ucode-mod-lua/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-base/Makefile",
+   "installed_path": "libs/luci-lib-base/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-chartjs/Makefile",
+   "installed_path": "libs/luci-lib-chartjs/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-httpclient/Makefile",
+   "installed_path": "libs/luci-lib-httpclient/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-httpprotoutils/Makefile",
+   "installed_path": "libs/luci-lib-httpprotoutils/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-ip/Makefile",
+   "installed_path": "libs/luci-lib-ip/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-ip/src/Makefile",
+   "installed_path": "libs/luci-lib-ip/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-ipkg/Makefile",
+   "installed_path": "libs/luci-lib-ipkg/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-iptparser/Makefile",
+   "installed_path": "libs/luci-lib-iptparser/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-json/Makefile",
+   "installed_path": "libs/luci-lib-json/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-jsonc/Makefile",
+   "installed_path": "libs/luci-lib-jsonc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-jsonc/src/Makefile",
+   "installed_path": "libs/luci-lib-jsonc/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/.gitignore",
+   "installed_path": "libs/luci-lib-nixio/.gitignore",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/LICENSE",
+   "installed_path": "libs/luci-lib-nixio/LICENSE",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/Makefile",
+   "installed_path": "libs/luci-lib-nixio/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/NOTICE",
+   "installed_path": "libs/luci-lib-nixio/NOTICE",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/README",
+   "installed_path": "libs/luci-lib-nixio/README",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-nixio/src/Makefile",
+   "installed_path": "libs/luci-lib-nixio/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-px5g/Makefile",
+   "installed_path": "libs/luci-lib-px5g/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-px5g/root/usr/sbin/px5g-genkeys",
+   "installed_path": "libs/luci-lib-px5g/root/usr/sbin/px5g-genkeys",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-px5g/src/Makefile",
+   "installed_path": "libs/luci-lib-px5g/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/luci-lib-uqr/Makefile",
+   "installed_path": "libs/luci-lib-uqr/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/rpcd-mod-luci/Makefile",
+   "installed_path": "libs/rpcd-mod-luci/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/rpcd-mod-rad3-enc/Makefile",
+   "installed_path": "libs/rpcd-mod-rad3-enc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/rpcd-mod-rad3-enc/files/rad3-enc",
+   "installed_path": "libs/rpcd-mod-rad3-enc/files/rad3-enc",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "libs/rpcd-mod-rrdns/Makefile",
+   "installed_path": "libs/rpcd-mod-rrdns/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-base/Makefile",
+   "installed_path": "modules/luci-base/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-base/htdocs/cgi-bin/luci",
+   "installed_path": "modules/luci-base/htdocs/cgi-bin/luci",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-base/root/etc/config/luci",
+   "installed_path": "etc/config/luci",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-base/root/etc/init.d/ucitrack",
+   "installed_path": "etc/init.d/ucitrack",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "modules/luci-base/root/etc/luci-uploads/.placeholder",
+   "installed_path": "etc/luci-uploads/.placeholder",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-base/root/usr/share/rpcd/ucode/luci",
+   "installed_path": "usr/share/rpcd/ucode/luci",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "modules/luci-base/src/Makefile",
+   "installed_path": "modules/luci-base/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-compat/Makefile",
+   "installed_path": "modules/luci-compat/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-lua-runtime/Makefile",
+   "installed_path": "modules/luci-lua-runtime/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-lua-runtime/src/Makefile",
+   "installed_path": "modules/luci-lua-runtime/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-admin-full/Makefile",
+   "installed_path": "modules/luci-mod-admin-full/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-battstatus/Makefile",
+   "installed_path": "modules/luci-mod-battstatus/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-dashboard/Makefile",
+   "installed_path": "modules/luci-mod-dashboard/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-dashboard/root/etc/config/dashboard",
+   "installed_path": "etc/config/dashboard",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-dsl/Makefile",
+   "installed_path": "modules/luci-mod-dsl/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-network/Makefile",
+   "installed_path": "modules/luci-mod-network/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-network/root/etc/uci-defaults/50_luci-mod-admin-full",
+   "installed_path": "etc/uci-defaults/50_luci-mod-admin-full",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "modules/luci-mod-network/root/usr/libexec/luci-peeraddr",
+   "installed_path": "usr/libexec/luci-peeraddr",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "modules/luci-mod-rpc/Makefile",
+   "installed_path": "modules/luci-mod-rpc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-status/Makefile",
+   "installed_path": "modules/luci-mod-status/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-status/root/usr/libexec/syslog-wrapper",
+   "installed_path": "usr/libexec/syslog-wrapper",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "modules/luci-mod-status/src/Makefile",
+   "installed_path": "modules/luci-mod-status/src/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "modules/luci-mod-system/Makefile",
+   "installed_path": "modules/luci-mod-system/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-3g/Makefile",
+   "installed_path": "protocols/luci-proto-3g/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-autoip/Makefile",
+   "installed_path": "protocols/luci-proto-autoip/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-batman-adv/Makefile",
+   "installed_path": "protocols/luci-proto-batman-adv/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-external/Makefile",
+   "installed_path": "protocols/luci-proto-external/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-gre/Makefile",
+   "installed_path": "protocols/luci-proto-gre/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-hnet/Makefile",
+   "installed_path": "protocols/luci-proto-hnet/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-ipip/Makefile",
+   "installed_path": "protocols/luci-proto-ipip/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-ipv6/Makefile",
+   "installed_path": "protocols/luci-proto-ipv6/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-mbim/Makefile",
+   "installed_path": "protocols/luci-proto-mbim/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-modemmanager/Makefile",
+   "installed_path": "protocols/luci-proto-modemmanager/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-ncm/Makefile",
+   "installed_path": "protocols/luci-proto-ncm/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-nebula/Makefile",
+   "installed_path": "protocols/luci-proto-nebula/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-openconnect/Makefile",
+   "installed_path": "protocols/luci-proto-openconnect/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-openfortivpn/Makefile",
+   "installed_path": "protocols/luci-proto-openfortivpn/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-ppp/Makefile",
+   "installed_path": "protocols/luci-proto-ppp/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-pppossh/Makefile",
+   "installed_path": "protocols/luci-proto-pppossh/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-qmi/Makefile",
+   "installed_path": "protocols/luci-proto-qmi/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-relay/Makefile",
+   "installed_path": "protocols/luci-proto-relay/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-sstp/Makefile",
+   "installed_path": "protocols/luci-proto-sstp/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-unet/Makefile",
+   "installed_path": "protocols/luci-proto-unet/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-vpnc/Makefile",
+   "installed_path": "protocols/luci-proto-vpnc/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-vti/Makefile",
+   "installed_path": "protocols/luci-proto-vti/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-vxlan/Makefile",
+   "installed_path": "protocols/luci-proto-vxlan/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-wireguard/Makefile",
+   "installed_path": "protocols/luci-proto-wireguard/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-xfrm/Makefile",
+   "installed_path": "protocols/luci-proto-xfrm/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "protocols/luci-proto-yggdrasil/Makefile",
+   "installed_path": "protocols/luci-proto-yggdrasil/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/Makefile",
+   "installed_path": "themes/luci-theme-bootstrap/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/htdocs/luci-static/bootstrap-dark",
+   "installed_path": "themes/luci-theme-bootstrap/htdocs/luci-static/bootstrap-dark",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/htdocs/luci-static/bootstrap-light",
+   "installed_path": "themes/luci-theme-bootstrap/htdocs/luci-static/bootstrap-light",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/root/etc/uci-defaults/30_luci-theme-bootstrap",
+   "installed_path": "etc/uci-defaults/30_luci-theme-bootstrap",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap-dark",
+   "installed_path": "usr/share/ucode/luci/template/themes/bootstrap-dark",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-bootstrap/ucode/template/themes/bootstrap-light",
+   "installed_path": "usr/share/ucode/luci/template/themes/bootstrap-light",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/LICENSE",
+   "installed_path": "themes/luci-theme-footstrap/LICENSE",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/Makefile",
+   "installed_path": "themes/luci-theme-footstrap/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/etc/config/footstrap",
+   "installed_path": "etc/config/footstrap",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/etc/uci-defaults/30_luci-theme-footstrap",
+   "installed_path": "etc/uci-defaults/30_luci-theme-footstrap",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/lib/upgrade/keep.d/luci-theme-footstrap",
+   "installed_path": "lib/upgrade/keep.d/luci-theme-footstrap",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-footstrap/root/www/cgi-bin/luci-theme-footstrap-pattern",
+   "installed_path": "www/cgi-bin/luci-theme-footstrap-pattern",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-material/Makefile",
+   "installed_path": "themes/luci-theme-material/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-material/root/etc/uci-defaults/30_luci-theme-material",
+   "installed_path": "etc/uci-defaults/30_luci-theme-material",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt-2020/Makefile",
+   "installed_path": "themes/luci-theme-openwrt-2020/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt-2020/root/etc/uci-defaults/30_luci-theme-openwrt-2020",
+   "installed_path": "etc/uci-defaults/30_luci-theme-openwrt-2020",
+   "in_exec_dir": true
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt/Makefile",
+   "installed_path": "themes/luci-theme-openwrt/Makefile",
+   "in_exec_dir": false
+  },
+  {
+   "repo_path": "themes/luci-theme-openwrt/root/etc/uci-defaults/30_luci-theme-openwrt",
+   "installed_path": "etc/uci-defaults/30_luci-theme-openwrt",
+   "in_exec_dir": true
+  }
+ ]
+}

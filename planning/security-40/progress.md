@@ -636,3 +636,13 @@ no internal scratch paths or model refs.
   dispatcher sources) -> #155 (fs sinks) -> #156 (adjacency). Exit definition:
   each claim re-gated Determined or honest census-Partial; nothing closes until
   all nine leave Blocked. Cross-linked to epic #43.
+
+## 2026-12-01 R4 resolved as staging-convention (not accept-rule gap)
+
+- #194 M1c decision: installed-path-shaped staging extracts 18/18 rpcd backends (all 5 previously-dropped
+  extensionless no-shebang files included); accept rule already admits them at main 9f486b4
+  (rpcd_raw_mode_full_path, extractor.rs:142-147). Producer staged-mode mapping defect filed separately
+  as codeql-ucode#197 (later). Claim "unextracted files" caveat struck at next re-gate.
+  Evidence: evidence/r4-convention-20261201/. Receipts: #194 comment 7323472239, #195 7323472830.
+- #194 M1a (PR #196): re-anchored rpc-ownership mutation to RpcCallFunction union; ownership smoke
+  green locally (OWNERSHIP_EXIT=0); push e92ed69224; CI watcher proc_cb41d810b501 on that head.
