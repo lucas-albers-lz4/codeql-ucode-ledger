@@ -631,3 +631,8 @@ no internal scratch paths or model refs.
   PHASE2_SUMMARY.md). Pins: luci `b2e0be4b…`, producer `9f486b4…`, extractor
   `8204f818…`, pack dbscheme `a32b8f63…`. No gate lifts, no `path_found`, no runtime
   verdicts. Security-40 tally now 29 Demonstrated / 9 Blocked / 2 Partial.
+- 2026-11-30: Umbrella tracker filed for the 9 remaining Blocked claims: ucode#195
+  (epic) — gate map over #194 (dispatch/paths/accept-rule) -> #53+#58 (concepts,
+  dispatcher sources) -> #155 (fs sinks) -> #156 (adjacency). Exit definition:
+  each claim re-gated Determined or honest census-Partial; nothing closes until
+  all nine leave Blocked. Cross-linked to epic #43.
