@@ -1,5 +1,20 @@
 # MVP-1: historical checks to continuous OpenWrt scanning
 
+Current decision (2026-12-02): **automatic OpenWrt and LuCI CodeQL scans
+are deferred while ucode language, model and query coverage matures**.
+This is still the direction of the project, not a claim that the current
+single-rule release is ready for unattended scanning. The CI-first
+dispatcher was disabled in GitHub Actions and its automatic trigger and
+write-capable job were removed in
+[codeql-openwrt PR #285](https://github.com/lucas-albers-lz4/codeql-openwrt/pull/285).
+Scheduled upstream discovery remains read-only; released scans remain
+available only through explicit, reviewed manual dispatch. The
+[scheduled LuCI audit](evidence/mvp-scheduled-luci-scan-audit-20261201/README.md)
+and [linked OpenWrt replay](evidence/mvp-linked-openwrt-target-mk-audit-20261201/README.md)
+are bounded evidence for the pilot, not an automatic-scan readiness verdict.
+Reintroducing the automatic trigger requires a separate producer coverage,
+release and consumer acceptance decision.
+
 Initial planning snapshot: 2026-11-23 UTC; progress refreshed 2026-11-25.
 The historical checks have since produced bounded local alerts, but the
 Linux release and operational gates remain open. Read [AGENTS.md](AGENTS.md),
