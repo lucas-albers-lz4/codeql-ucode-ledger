@@ -1,0 +1,267 @@
+{
+  "scope": "Reviewed v0.6 LuCI and packages-feed groups pending standalone profile acceptance",
+  "reference_consumer": "8a1666b27df2ec60205d70ec478db1bbef016fb3",
+  "reference_manifest_sha256": "9c004ed477665f6567a071eac45051445c61019af927bfa4e51bae4c50ebd490",
+  "previously_validated_separately": [
+    "base",
+    "mwan3",
+    "uvol"
+  ],
+  "targets": [
+    {
+      "repo": "luci",
+      "package": "luci-base",
+      "selected_ucode": 17,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 9,
+        "markup": 8
+      }
+    },
+    {
+      "repo": "packages",
+      "package": "prometheus-node-exporter-ucode",
+      "selected_ucode": 12,
+      "source_commit": "07e0d16305d2b5903b37ad7913e33e18795f81a4",
+      "routes": {
+        "plain": 11,
+        "markup": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-theme-footstrap",
+      "selected_ucode": 10,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 10
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-bmx7",
+      "selected_ucode": 4,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 4
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-commands",
+      "selected_ucode": 3,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1,
+        "markup": 2
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-dockerman",
+      "selected_ucode": 3,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 3
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-theme-bootstrap",
+      "selected_ucode": 3,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 3
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-wifihistory",
+      "selected_ucode": 2,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 2
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-theme-material",
+      "selected_ucode": 2,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 2
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-theme-openwrt",
+      "selected_ucode": 2,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 2
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-theme-openwrt-2020",
+      "selected_ucode": 2,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 2
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-adblock-fast",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-advanced-reboot",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-ddns",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-example",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-lldpd",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-lxc",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-rustdesk-server",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-statistics",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-tailscale-community",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-upnp",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-weechat",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-app-wol",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-mod-dashboard",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-mod-status",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "markup": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-proto-openconnect",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-proto-openfortivpn",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    },
+    {
+      "repo": "luci",
+      "package": "luci-proto-wireguard",
+      "selected_ucode": 1,
+      "source_commit": "b2e0be4b46ec0fd43394c081fa7c50657af14011",
+      "routes": {
+        "plain": 1
+      }
+    }
+  ]
+}
