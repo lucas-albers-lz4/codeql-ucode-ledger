@@ -27,12 +27,16 @@ The base source projection pins OpenWrt
 
 Both base manifests and release identities were compared with the consumer
 lock and receipts. The opt-in result was also checked against the pinned
-site oracle and the rc.3 source query digest. The package comparison used
-the checked-in native APK oracles, including their package metadata members.
+site oracle and the rc.3 source query digest. Both decoded base success and diagnostic tables matched the routes and
+receipts. The package comparison used the checked-in native APK oracles, including their package metadata members.
 It checked the path and digest map, each route, exact successful extraction
 rows, diagnostics and SARIF result arrays. The package archives were
 authenticated and staged by the hosted job. This offline comparison used
-its outputs. [Base profile](https://github.com/lucas-albers-lz4/codeql-openwrt/blob/4cc67009e29cc565e9f3c4603ccff73b98b5ec78/docs/openwrt-base-25-12-source-profile.json) ·
+its outputs. The SHA-256 of the checked-in consumer release lock was
+`18b7e9952037795fae8cf769117bb44d9501180f3609a1673e9a4ffed14cf828`.
+The native fixture lock was
+`24b52668e645b4dc8fa4a6dd31598c27827d9bcb5ddac6504f83a285ae9c8b1e`.
+[Base profile](https://github.com/lucas-albers-lz4/codeql-openwrt/blob/4cc67009e29cc565e9f3c4603ccff73b98b5ec78/docs/openwrt-base-25-12-source-profile.json) ·
 [Site oracle](https://github.com/lucas-albers-lz4/codeql-openwrt/blob/4cc67009e29cc565e9f3c4603ccff73b98b5ec78/docs/openwrt-base-25-12-ubus-oracle.json) ·
 [Historical oracle](https://github.com/lucas-albers-lz4/codeql-openwrt/blob/4cc67009e29cc565e9f3c4603ccff73b98b5ec78/docs/r3-openvpn-source-oracle.json) ·
 [Native fixture lock](https://github.com/lucas-albers-lz4/codeql-openwrt/blob/4cc67009e29cc565e9f3c4603ccff73b98b5ec78/evidence/native-apk-25-12/lock.json)
@@ -81,20 +85,29 @@ The local CodeQL 2.27.7 run matched 13 routes, 12 successful identities
 and the original two diagnostic entities. The two new cases each had
 one successful row. Deleting the second expected ordinal failed stage
 preparation. Deleting its matching successful row failed output
-verification. The final local candidate took 7.05 s, including 0.578 s indexing,
-1.094 s finalization and 3.727 s for both queries and decodes.
-Independent review found that a padded section marker could consume
-the next expectation in the first draft. The corrected parser shares
-marker boundaries for validation and slicing. Controls check padded
-terminators and reject unsupported per-case mode arguments. The
+verification. The reviewed head `5ab55df1ce7edbefbaabd20689295887532b0080` took
+7.38 s locally, including 0.580 s indexing, 1.080 s finalization and
+3.701 s for both queries and decodes. All phases exited zero.
+Independent review found two boundary defects in earlier drafts.
+The corrected parser uses the same marker boundaries for validation
+and slicing, including padded terminators, and rejects unsupported
+mode arguments and compact support-file markers. The three controls
+run inside the hosted compatibility step. The
 extractor and QL dependencies were copied from the matching #208
-build into fresh run-owned paths. Hosted validation is tracked on #209.
+build into fresh run-owned paths. The hosted Linux compatibility step
+passed in 12 s and reproduced all 13 route decisions, 12 exact
+successful-file rows and both diagnostic locations, labels and severities.
+The ZIP preflight names the hosted checkout
+`24bf298c2431f48f38e94616b746bd84231ea3de`, which has the reviewed head
+and current base as parents and the reviewed tree
+`5929ce8a3a0b731b0dfd8e943cd86c3305357acb`.
+[Follow-up Linux gate](https://github.com/lucas-albers-lz4/codeql-ucode/actions/runs/51672376034/job/159727657764)
 
 ## Artifact identities
 
 Each archive was downloaded with
 `gh api repos/lucas-albers-lz4/REPOSITORY/actions/artifacts/ID/zip`
-and checked with `shasum -a 256`. All five downloads matched the digest
+and checked with `shasum -a 256`. All six downloads matched the digest
 published by GitHub. Artifact links can expire. This record retains the
 digests, input identities and comparison results.
 
@@ -105,6 +118,7 @@ digests, input identities and comparison results.
 | [Historical 17379151897](https://github.com/lucas-albers-lz4/codeql-openwrt/actions/runs/50657743431/artifacts/17379151897) | `86ebd493f5118a50af13e046ddcee634fdb5fe74f87e0265b5f47d80ef57ca3e` |
 | [Native APK 17378433436](https://github.com/lucas-albers-lz4/codeql-openwrt/actions/runs/50658054336/artifacts/17378433436) | `7284867560d1ee4a02124fcefaa2baaa0a6f661f6664ea85c14217d90c7de4c1` |
 | [Compatibility 17716402819](https://github.com/lucas-albers-lz4/codeql-ucode/actions/runs/51459947945/artifacts/17716402819) | `7eded04b5535c595113f614befe7d87fa57d7f116e7c933049c76f2e340bb65f` |
+| [Two-case compatibility 17803752907](https://github.com/lucas-albers-lz4/codeql-ucode/actions/runs/51672376034/artifacts/17803752907) | `97da73feb6a6db15f1114433aa6e49b589adc371de48fe033cd66044c3fada48` |
 
 ## Reuse for the component pilot
 
