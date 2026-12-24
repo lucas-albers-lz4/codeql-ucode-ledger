@@ -1,5 +1,11 @@
 # Next batch: prioritize bounded evidence leads
 
+The [December 24 evidence update](evidence/rc3-pilot-and-upstream-compatibility/README.md)
+records the released OpenWrt 25.12 rc.3 handoff, the upstream extractor
+compatibility gate and their relationship to the
+[component pilot](https://github.com/lucas-albers-lz4/codeql-ucode-ledger/issues/29).
+The OpenWrt scan remains manually dispatched.
+
 The active [MVP-1.md](MVP-1.md) plan uses three internal release tickets and
 two historical shell cases as its first gate, then advances through
 current-corpus scanning, incoming-change CI, maintained releases, alert triage
