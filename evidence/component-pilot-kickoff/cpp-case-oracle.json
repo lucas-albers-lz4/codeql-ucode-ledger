@@ -1,0 +1,97 @@
+{
+  "GHSA-788h-w5m4-j5xv": {
+    "path": "ubus.c",
+    "previous": {
+      "sha256": "1eaee34402712e78ff7a5660e2b074dc915a0624f0f713847ee45d64647cbf71",
+      "spans": {
+        "uh_ubus_list_cb": [
+          602,
+          656
+        ],
+        "uh_ubus_send_list": [
+          658,
+          694
+        ]
+      }
+    },
+    "fixed": {
+      "sha256": "11638cf862fd8638ad37a5e35c01f859f47648a7bca248078f98efb0d17985d6",
+      "spans": {
+        "uh_ubus_list_cb": [
+          665,
+          737
+        ],
+        "uh_ubus_send_list": [
+          781,
+          869
+        ]
+      }
+    }
+  },
+  "GHSA-8m22-f4hp-hpp4": {
+    "path": "ubus.c",
+    "previous": {
+      "sha256": "1eaee34402712e78ff7a5660e2b074dc915a0624f0f713847ee45d64647cbf71",
+      "spans": {
+        "uh_ubus_send_list": [
+          658,
+          694
+        ],
+        "uh_ubus_handle_request_object": [
+          771,
+          827
+        ]
+      }
+    },
+    "fixed": {
+      "sha256": "11638cf862fd8638ad37a5e35c01f859f47648a7bca248078f98efb0d17985d6",
+      "spans": {
+        "uh_ubus_valid_list_params": [
+          739,
+          768
+        ],
+        "uh_ubus_send_list": [
+          781,
+          869
+        ],
+        "uh_ubus_handle_request_object": [
+          946,
+          1004
+        ]
+      }
+    }
+  },
+  "GHSA-p2hf-3hpj-hfpc": {
+    "path": "client.c",
+    "previous": {
+      "sha256": "54adf9dcc2f90bf588d760df1617d60d293ccbc7a592a91b90984a70f00e7273",
+      "spans": {
+        "client_close": [
+          765,
+          786
+        ],
+        "uh_client_notify_state": [
+          788,
+          809
+        ]
+      }
+    },
+    "fixed": {
+      "sha256": "54b93e183b55fbbb8992a1997d3ec088441b15d28c0a1d0cea62ebf26fda165d",
+      "spans": {
+        "client_close": [
+          868,
+          889
+        ],
+        "uh_client_notify_state": [
+          983,
+          1013
+        ],
+        "uh_client_body_complete": [
+          972,
+          981
+        ]
+      }
+    }
+  }
+}
