@@ -1,0 +1,129 @@
+{
+  "consumer_hosted": {
+    "consumer_commit": "4cc67009e29cc565e9f3c4603ccff73b98b5ec78",
+    "release_tag": "v0.1.0-rc.3",
+    "resolved_query_count": 3,
+    "run_id": "51834021208-1",
+    "sarif": {
+      "result_count": 0,
+      "rule_ids": [
+        "ucode/m4/direct-rpc-shell-word"
+      ],
+      "sha256": "53e17c9334bc1a426c375e8b158e355e1dbf90de0416e786e7bee76d3d484d92"
+    },
+    "summary": {
+      "excluded": 4,
+      "extracted_once": 45,
+      "extraction_errors": 0,
+      "inconclusive": [],
+      "results": 0,
+      "selected": 45
+    },
+    "ubus_inventory": {
+      "count": 36,
+      "sha256": "94347a3f8e64b150cdee6346446901320c0172ca1608ad34826bb4d59de0c28b"
+    },
+    "zip_sha256": "c102584116ab13e64781df351180724d8e9f657f97223a6b8534e8a628a684ef"
+  },
+  "cpp_control": {
+    "diagnostic_errors": 0,
+    "eligible_negative_line": 3,
+    "eligible_negative_result_count": 0,
+    "extract_seconds": 3.22,
+    "result": {
+      "path": "IntMultToLong.cpp",
+      "rule_id": "cpp/integer-multiplication-cast-to-long",
+      "sarif_region": {
+        "endColumn": 15,
+        "startColumn": 10,
+        "startLine": 2
+      }
+    },
+    "sarif_sha256": "16b3277326aa75d079fc58643ac7e2bbff1bf692c733d48b2d950ce384e10e5f",
+    "source_git_blob": "33afaa6677b384ffa44f14563a9e85efd9fcdc3a",
+    "source_revision": "ddc0325ff08acb437bfaf503904ab96360fb169a",
+    "stage_sha256": "40e4b2e00ca7f2e897a67e8b46cf9432c670742e50bbf160a1afa7f4053f6d97",
+    "success_paths": {
+      "IntMultToLong.cpp": 1
+    },
+    "suite_queries": 61,
+    "suite_seconds": 5.24
+  },
+  "ucode_observations": {
+    "fixed": {
+      "alert_count": 0,
+      "database_seconds": 1.77,
+      "diagnostics_seconds": 3.61,
+      "extraction_errors": 0,
+      "git_blob": "239e025f646a2279c60e3a2fbb09a40211188c2d",
+      "routes": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": {
+          "classification": "plain",
+          "reason": "rpcd_raw_mode_full_path",
+          "status": "plain_route_selected"
+        }
+      },
+      "rule_ids": [
+        "ucode/m4/direct-rpc-shell-word"
+      ],
+      "sarif_sha256": "4ec0a3d8f88ed9754a9673e5173f7c841426d3d12afe1985eadd34e17d05f584",
+      "stage_files": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": "570003b9ca0bb702409e85794598c3bfa826c9ad1ee52cc2d4d0dd1362a0e0a7"
+      },
+      "success_paths": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": 1
+      },
+      "suite_seconds": 3.76
+    },
+    "previous": {
+      "alert_count": 0,
+      "database_seconds": 1.78,
+      "diagnostics_seconds": 3.62,
+      "extraction_errors": 0,
+      "git_blob": "eb3b418f855d24ae0a34d5d09a289b9342098129",
+      "routes": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": {
+          "classification": "plain",
+          "reason": "rpcd_raw_mode_full_path",
+          "status": "plain_route_selected"
+        }
+      },
+      "rule_ids": [
+        "ucode/m4/direct-rpc-shell-word"
+      ],
+      "sarif_sha256": "e61aeb0f1e55dad749d8af52d36747f47e2e4e9c00185f6a5f70ce3a709b2d4b",
+      "stage_files": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": "6593792678951fd500c2b090d17d9e500a05a642cfb996ee02c1649473152410"
+      },
+      "success_paths": {
+        "usr/share/rpcd/ucode/luci.openvpn.uc": 1
+      },
+      "suite_seconds": 3.69
+    },
+    "routing": {
+      "database_seconds": 1.89,
+      "diagnostics_seconds": 3.59,
+      "extraction_errors": 0,
+      "git_blob": "b54011a84f4f2f7b0eeb89dcb06034574cb49099",
+      "routes": {
+        "modules/luci-base/root/usr/share/rpcd/ucode/luci": {
+          "classification": "excluded",
+          "reason": "no_ucode_route",
+          "status": "excluded"
+        },
+        "usr/share/rpcd/ucode/luci": {
+          "classification": "plain",
+          "reason": "rpcd_raw_mode_full_path",
+          "status": "plain_route_selected"
+        }
+      },
+      "stage_files": {
+        "modules/luci-base/root/usr/share/rpcd/ucode/luci": "04c9cc966f9cbdd9bea942f55ab139ba11bff78e751ed3ee2e99f52be9c73dbf",
+        "usr/share/rpcd/ucode/luci": "04c9cc966f9cbdd9bea942f55ab139ba11bff78e751ed3ee2e99f52be9c73dbf"
+      },
+      "success_paths": {
+        "usr/share/rpcd/ucode/luci": 1
+      }
+    }
+  }
+}
