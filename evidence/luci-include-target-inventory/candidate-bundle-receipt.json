@@ -1,0 +1,11 @@
+{
+  "bundle_producer_commit": "4c7bffa987c778d0302ea3efbdb90845e65564b7",
+  "bundle_sha256": "e7615bad9ab238971737cd4535517a770858c4eb34961694788fd8ca836fe1e8",
+  "native_suites": [
+    "DirectRpcShellWord.ql",
+    "ExtractionErrors.ql",
+    "SuccessfullyExtractedFiles.ql"
+  ],
+  "query_sha256": "48ed62a7d6ed67dada83b5f421ed682bacbad9f8b3b9209b38e22e28a9e0828b",
+  "zip_sha256": "5c8aafd1cec6063eddad8a99f978be46829ea85bc5001df67f72a37d32f8bd4e"
+}
