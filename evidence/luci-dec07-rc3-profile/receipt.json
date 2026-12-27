@@ -1,0 +1,198 @@
+{
+  "hosted": {
+    "alerts": [],
+    "artifact_zip_sha256": "362a0c5ead5f0b689c0173023283471eec50ea0bfe270a446d80c9c88b1a2107",
+    "consumer_commit": "9c6ec7473ad389483fe29f0573fe5148df73f5e4",
+    "error_count": 0,
+    "excluded_count": 8,
+    "phase_seconds": {
+      "codeql-version": 0.602,
+      "database-finalize": 2.819,
+      "database-index": 1.123,
+      "database-init": 0.985,
+      "default-suite-analyze": 8.201,
+      "errors-decode": 0.492,
+      "errors-query": 2.936,
+      "install-ql-lib": 5.195,
+      "install-ql-src": 5.835,
+      "resolve-suite": 0.745,
+      "success-decode": 0.502,
+      "success-query": 3.684
+    },
+    "release": "v0.1.0-rc.3",
+    "resolved_queries": [
+      "ucode/diagnostics/extraction-errors",
+      "ucode/diagnostics/successfully-extracted-files",
+      "ucode/m4/direct-rpc-shell-word"
+    ],
+    "route_counts": {
+      "markup": 26,
+      "plain": 51
+    },
+    "run_id": "52151506753-1",
+    "sarif": {
+      "result_count": 0,
+      "rule_ids": [
+        "ucode/m4/direct-rpc-shell-word"
+      ],
+      "sha256": "302015bd81ad8cd2afdf12b9d84a972b369082eef9795f9f53b67584e651b2eb"
+    },
+    "success_count": 77
+  },
+  "local": {
+    "error_count": 0,
+    "footstrap": {
+      "fields": {
+        "raw_output_sha256": "c8110aa405db10db96192a6c87ec1bc607a39fbb5015f64a95c0728a3d47e304",
+        "raw_rows_in_full_query": 20,
+        "rows": [
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            32,
+            4,
+            "boardinfo",
+            "shorthand"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            32,
+            4,
+            "fs_defaults",
+            "shorthand"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            192,
+            10,
+            "label",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            192,
+            10,
+            "path",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            192,
+            10,
+            "text",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            192,
+            10,
+            "title",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            201,
+            10,
+            "label",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            201,
+            10,
+            "path",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            201,
+            10,
+            "text",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            201,
+            10,
+            "title",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            210,
+            10,
+            "text",
+            "named"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            210,
+            10,
+            "title",
+            "named"
+          ]
+        ]
+      },
+      "scope_joins": {
+        "raw_output_sha256": "28b8381ec488f6593fe385e8c3f7527ddee84ac41abe109d12f5dafacb2038fb",
+        "raw_rows_in_full_query": 2,
+        "rows": [
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+            "boardinfo"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+            "fs_defaults"
+          ]
+        ]
+      },
+      "targets": {
+        "raw_output_sha256": "20704a1a96aede54f47882687ee87742e7aed1fb0be8dda0e3dec032fb47677f",
+        "raw_rows_in_full_query": 32,
+        "rows": [
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            32,
+            4,
+            "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            192,
+            10,
+            "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            201,
+            10,
+            "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+          ],
+          [
+            "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+            210,
+            10,
+            "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+          ]
+        ]
+      }
+    },
+    "route_counts": {
+      "markup": 26,
+      "plain": 51
+    },
+    "seconds": {
+      "database": 8.36,
+      "diagnostics_queries_and_decodes": 6.71,
+      "footstrap_queries_and_decodes": 12.28
+    },
+    "success_count": 77
+  },
+  "oracle_sha256": "d29253e18633bacc19a858e1a31610147d09ae16fc5b5bc16e115d08e27330d6",
+  "source": {
+    "commit": "20ec61d6bb3d980e03b498a9546a682ee8e8e280",
+    "tree": "34a21921435c66d4297d3d2dfeddd6cb18f05105"
+  }
+}
