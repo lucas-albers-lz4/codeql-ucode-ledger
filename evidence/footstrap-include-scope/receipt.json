@@ -1,0 +1,254 @@
+{
+  "diagnostic_query_outputs_sha256": {
+    "ExtractionErrors": "2c38be0a7d1935f63300ceccb92fd50f5bb76b829bcd0bac782393521a7665fc",
+    "FootstrapScopeFields": "25b887f83b3f9a507337844c31caa991c36c169a419e87578e981317c3c822ca",
+    "FootstrapScopeJoins": "0d65853f5a738e126ced16f2d89e3734398884b43909d5e0ddd0bafaebaf4e9b",
+    "FootstrapScopeTargets": "333bbaf7e9f4c1aba824682767c97dbc4a740383fe7d7883f512e7d149e3d2e8",
+    "SuccessfullyExtractedFiles": "553f947cb7c1de10eeaeaf117dc4d69b91417602f412d438f65a955f2883fedb"
+  },
+  "extraction_errors": 0,
+  "fields": [
+    [
+      "usr/share/ucode/luci/template/scope-identity-control.ut",
+      1,
+      4,
+      "text",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/scope-identity-control.ut",
+      1,
+      4,
+      "title",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      32,
+      4,
+      "boardinfo",
+      "shorthand"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      32,
+      4,
+      "fs_defaults",
+      "shorthand"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      192,
+      10,
+      "label",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      192,
+      10,
+      "path",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      192,
+      10,
+      "text",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      192,
+      10,
+      "title",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      201,
+      10,
+      "label",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      201,
+      10,
+      "path",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      201,
+      10,
+      "text",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      201,
+      10,
+      "title",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      210,
+      10,
+      "text",
+      "named"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      210,
+      10,
+      "title",
+      "named"
+    ]
+  ],
+  "files": {
+    "usr/share/ucode/luci/template/scope-identity-control.ut": {
+      "sha256": "7dd0306cb2e79590a19c3754081ae6cf06b2a539741923630eb8bd683f65dbb8",
+      "source": "synthetic control"
+    },
+    "usr/share/ucode/luci/template/themes/footstrap/header.ut": {
+      "blob": "3ca03331e81d8b12a2393ef2e13f12ef928e4bfe",
+      "sha256": "beec15961d9c14604566325f4b55432c05fd6c55aa8caaa758529f2466c7e1ef",
+      "source": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut"
+    },
+    "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut": {
+      "blob": "b7d2427a846c8a0ff18df95f9a44455d163c8cb5",
+      "sha256": "8e09d37ea629c4f6a8e70e66b7ed83e5bba07f5834a0f5b32292592905ecfff9",
+      "source": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/head.ut"
+    },
+    "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut": {
+      "blob": "c6227eab78e51dd3eafdece95f9ee5b068eb5a60",
+      "sha256": "f62394bd53676b24d04d6f6a563057358383933b2834bee8981f2c239760538c",
+      "source": "themes/luci-theme-footstrap/ucode/template/themes/footstrap/partials/notice.ut"
+    },
+    "usr/share/ucode/luci/template/themes/near-miss/notice.ut": {
+      "sha256": "f62394bd53676b24d04d6f6a563057358383933b2834bee8981f2c239760538c",
+      "source": "synthetic control"
+    }
+  },
+  "pre_output_oracle_sha256": "d05316984939e8e525550ad68d0fd98032d0688a74456e14f2452108d5a7bf1a",
+  "routes": [
+    [
+      "usr/share/ucode/luci/template/scope-identity-control.ut",
+      "markup",
+      "ut_markup_extension",
+      "inconclusive",
+      "markup_not_modeled"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      "markup",
+      "ut_markup_extension",
+      "inconclusive",
+      "markup_not_modeled"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+      "markup",
+      "ut_markup_extension",
+      "inconclusive",
+      "markup_not_modeled"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut",
+      "markup",
+      "ut_markup_extension",
+      "inconclusive",
+      "markup_not_modeled"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/near-miss/notice.ut",
+      "markup",
+      "ut_markup_extension",
+      "inconclusive",
+      "markup_not_modeled"
+    ]
+  ],
+  "scope_joins": [
+    [
+      "usr/share/ucode/luci/template/scope-identity-control.ut",
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut",
+      "title"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+      "boardinfo"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+      "fs_defaults"
+    ]
+  ],
+  "successful_files": [
+    "usr/share/ucode/luci/template/scope-identity-control.ut",
+    "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+    "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut",
+    "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut",
+    "usr/share/ucode/luci/template/themes/near-miss/notice.ut"
+  ],
+  "targets": [
+    [
+      "usr/share/ucode/luci/template/scope-identity-control.ut",
+      1,
+      4,
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      32,
+      4,
+      "usr/share/ucode/luci/template/themes/footstrap/partials/head.ut"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      192,
+      10,
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      201,
+      10,
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+    ],
+    [
+      "usr/share/ucode/luci/template/themes/footstrap/header.ut",
+      210,
+      10,
+      "usr/share/ucode/luci/template/themes/footstrap/partials/notice.ut"
+    ]
+  ],
+  "times_seconds": {
+    "database_finalize": 1.22,
+    "database_index": 0.7,
+    "database_init": 0.5,
+    "errors_query_and_decode": [
+      1.58,
+      0.26
+    ],
+    "include_targets_query_and_decode": [
+      2.21,
+      0.28
+    ],
+    "scope_fields_query_and_decode": [
+      2.3,
+      0.29
+    ],
+    "scope_joins_query_and_decode": [
+      2.53,
+      0.28
+    ],
+    "successful_files_query_and_decode": [
+      1.94,
+      0.26
+    ]
+  }
+}
