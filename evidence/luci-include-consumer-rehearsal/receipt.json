@@ -1,0 +1,530 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "consumer-pin",
+      "peak_rss_bytes": 4849664,
+      "wall_seconds": 0.207
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "consumer-status",
+      "peak_rss_bytes": 6651904,
+      "wall_seconds": 0.045
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "cwd": "$PRODUCER",
+      "exit": 0,
+      "label": "producer-pin",
+      "peak_rss_bytes": 5292032,
+      "wall_seconds": 0.023
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "$PRODUCER",
+      "exit": 0,
+      "label": "producer-status",
+      "peak_rss_bytes": 6864896,
+      "wall_seconds": 0.053
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD",
+        "HEAD^{tree}"
+      ],
+      "cwd": "$LUCI",
+      "exit": 0,
+      "label": "luci-pin",
+      "peak_rss_bytes": 5177344,
+      "wall_seconds": 0.022
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "$LUCI",
+      "exit": 0,
+      "label": "luci-status",
+      "peak_rss_bytes": 9355264,
+      "wall_seconds": 0.336
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "version"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "codeql-version",
+      "peak_rss_bytes": 100990976,
+      "wall_seconds": 0.479
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "database",
+        "init",
+        "$RUN/producer-run/database",
+        "--language=ucode",
+        "--search-path=$RUN/producer-run/bundle/extractor-pack",
+        "--source-root=$RUN/stage",
+        "--common-caches=$RUN/producer-run/cache/database"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "database-init",
+      "peak_rss_bytes": 122421248,
+      "wall_seconds": 0.961
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "database",
+        "index-files",
+        "--language=ucode",
+        "--include=**/*",
+        "--working-dir=$RUN/stage",
+        "--common-caches=$RUN/producer-run/cache/database",
+        "$RUN/producer-run/database"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "database-index",
+      "peak_rss_bytes": 120651776,
+      "wall_seconds": 4.581
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "database",
+        "finalize",
+        "$RUN/producer-run/database",
+        "--common-caches=$RUN/producer-run/cache/database"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "database-finalize",
+      "peak_rss_bytes": 322093056,
+      "wall_seconds": 2.868
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "resolve",
+        "queries",
+        "--format=json",
+        "$RUN/producer-run/bundle/ql/src/codeql-suites/code-scanning.qls",
+        "--search-path=$RUN/producer-run/bundle/extractor-pack:$RUN/producer-run/bundle/ql/lib:$RUN/producer-run/bundle/ql/src"
+      ],
+      "cwd": "$CONSUMER",
+      "exit": 0,
+      "label": "resolve-default-suite",
+      "peak_rss_bytes": 118833152,
+      "wall_seconds": 0.73
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "query",
+        "run",
+        "$RUN/producer-run/bundle/ql/src/diagnostics/SuccessfullyExtractedFiles.ql",
+        "--database=$RUN/producer-run/database",
+        "--search-path=$RUN/producer-run/bundle/extractor-pack:$RUN/producer-run/bundle/ql/lib:$RUN/producer-run/bundle/ql/src",
+        "--common-caches=$RUN/producer-run/cache/queries",
+        "--compilation-cache=$RUN/producer-run/cache/compile",
+        "--no-default-compilation-cache",
+        "--threads=1",
+        "--ram=2048",
+        "--output=$RUN/out/success.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "success-query",
+      "peak_rss_bytes": 396509184,
+      "wall_seconds": 3.557
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "bqrs",
+        "decode",
+        "--format=json",
+        "--entities=id,url",
+        "$RUN/out/success.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "success-decode",
+      "peak_rss_bytes": 104316928,
+      "wall_seconds": 0.509
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "query",
+        "run",
+        "$RUN/producer-run/bundle/ql/src/diagnostics/ExtractionErrors.ql",
+        "--database=$RUN/producer-run/database",
+        "--search-path=$RUN/producer-run/bundle/extractor-pack:$RUN/producer-run/bundle/ql/lib:$RUN/producer-run/bundle/ql/src",
+        "--common-caches=$RUN/producer-run/cache/queries",
+        "--compilation-cache=$RUN/producer-run/cache/compile",
+        "--no-default-compilation-cache",
+        "--threads=1",
+        "--ram=2048",
+        "--output=$RUN/out/errors.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "errors-query",
+      "peak_rss_bytes": 304414720,
+      "wall_seconds": 2.643
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "bqrs",
+        "decode",
+        "--format=json",
+        "--entities=id,url",
+        "$RUN/out/errors.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "errors-decode",
+      "peak_rss_bytes": 103333888,
+      "wall_seconds": 0.487
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "query",
+        "run",
+        "$RUN/producer-run/bundle/ql/src/m4/LuciMarkupIncludeTargets.ql",
+        "--database=$RUN/producer-run/database",
+        "--search-path=$RUN/producer-run/bundle/extractor-pack:$RUN/producer-run/bundle/ql/lib:$RUN/producer-run/bundle/ql/src",
+        "--common-caches=$RUN/producer-run/cache/queries",
+        "--compilation-cache=$RUN/producer-run/cache/compile",
+        "--no-default-compilation-cache",
+        "--threads=1",
+        "--ram=2048",
+        "--output=$RUN/out/luci-include-inventory.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "luci-include-inventory-query",
+      "peak_rss_bytes": 410517504,
+      "wall_seconds": 3.661
+    },
+    {
+      "argv": [
+        "$CODEQL",
+        "bqrs",
+        "decode",
+        "--format=json",
+        "--entities=id,url",
+        "$RUN/out/luci-include-inventory.bqrs"
+      ],
+      "cwd": "$RUN/producer-run/bundle",
+      "exit": 0,
+      "label": "luci-include-inventory-decode",
+      "peak_rss_bytes": 104284160,
+      "wall_seconds": 0.493
+    }
+  ],
+  "dependency_file_count": 82,
+  "dependency_inventory_sha256": "75de4e978abd3b82cd008b4cac0461fec67f8f895ceddf4852c023f0f175cb44",
+  "harness_sha256": "c429da9a2bc7a3b50386a2302c0872381af650caa0e68bfc450348934585ccac",
+  "hosted_contract": {
+    "base": "9c6ec7473ad389483fe29f0573fe5148df73f5e4",
+    "checkout": "8a6ea827b94f811afef7a096fcc7e39c8c818b08",
+    "checkout_tree": "1066cacfd2c4803130e715636a72da203f4c395b",
+    "head": "a014f87a4516e84db74ea21cf192ada59bed85e1",
+    "jobs": {
+      "contract": "success",
+      "scan": "skipped"
+    },
+    "tests": 50,
+    "url": "https://github.com/lucas-albers-lz4/codeql-openwrt/actions/runs/52348131945"
+  },
+  "observed": {
+    "consumer_query_decode_and_publish_seconds": 4.182,
+    "default_query_names": [
+      "DirectRpcShellWord.ql",
+      "ExtractionErrors.ql",
+      "SuccessfullyExtractedFiles.ql"
+    ],
+    "distinct_call_entities": 35,
+    "excluded": 8,
+    "extraction_errors": 0,
+    "inventory_dispositions": {
+      "literal_unresolved": 1,
+      "nonliteral": 2,
+      "resolved": 32
+    },
+    "rejection_controls": {
+      "active_rc3": "this release does not include the LuCI include inventory query",
+      "duplicate_entity": "LuCI include inventory repeats or lacks a call entity identity",
+      "duplicate_tuple": "LuCI include inventory differs from source oracle: missing={}, unexpected={('usr/share/ucode/luci/template/admin_status/index.ut', 7, 4, 'resolved', 'usr/share/ucode/luci/template/header.ut'): 1}",
+      "foreign_uri": "LuCI include entity does not match its staged source location",
+      "offstage_target": "invalid LuCI include disposition or staged target",
+      "unresolved_with_target": "invalid LuCI include disposition or staged target",
+      "wrong_staged_target": "LuCI include inventory differs from source oracle: missing={('usr/share/ucode/luci/template/admin_status/index.ut', 7, 4, 'resolved', 'usr/share/ucode/luci/template/header.ut'): 1}, unexpected={('usr/share/ucode/luci/template/admin_status/index.ut', 7, 4, 'resolved', 'usr/share/ucode/luci/template/footer.ut'): 1}"
+    },
+    "route_counts": {
+      "markup": 26,
+      "plain": 51
+    },
+    "sidecar_sha256": "05d6d18802e6e0355d0790e960445dd261c220270ea8339e536a4ad12b5ad0bb",
+    "successful_files": 77
+  },
+  "preflight": {
+    "candidate_artifact": "52173658967/18001727967",
+    "candidate_bundle_sha256": "e7615bad9ab238971737cd4535517a770858c4eb34961694788fd8ca836fe1e8",
+    "candidate_manifest_sha256": "2df9d3c48f0ac378bfb9be12259011c36e65743fb2209d9794810671715701c1",
+    "candidate_ql_files": 369,
+    "candidate_query_sha256": "48ed62a7d6ed67dada83b5f421ed682bacbad9f8b3b9209b38e22e28a9e0828b",
+    "candidate_zip_sha256": "5c8aafd1cec6063eddad8a99f978be46829ea85bc5001df67f72a37d32f8bd4e",
+    "codeql_executable_sha256": "4cc0b30cb027a9e162bb7b2ae71a8de688ba5cb71b06fa46e5903d538e5e119c",
+    "consumer": {
+      "commit": "a014f87a4516e84db74ea21cf192ada59bed85e1",
+      "dirty": false,
+      "tree": "1066cacfd2c4803130e715636a72da203f4c395b"
+    },
+    "consumer_oracle_sha256": "ca7d1ac9da2ad6030b466bb109d9f6892f8c3143ec667dca771522ff7ae37894",
+    "extractor_executable_sha256": "4196e8204f5abb22741ce1f3090818db72f41c9495aed1f4438fe073590045ad",
+    "free_bytes": 72557858816,
+    "git_stage_seconds": 3.036,
+    "locks": {
+      "ql/lib/codeql-pack.lock.yml": "bce2891940f09fcac3337b250707047ba9fd06d307abdbc7cb42c2ed193751a3",
+      "ql/src/codeql-pack.lock.yml": "bce2891940f09fcac3337b250707047ba9fd06d307abdbc7cb42c2ed193751a3"
+    },
+    "luci": {
+      "commit": "20ec61d6bb3d980e03b498a9546a682ee8e8e280",
+      "dirty": false,
+      "tree": "34a21921435c66d4297d3d2dfeddd6cb18f05105"
+    },
+    "physical_memory_bytes": 17179869184,
+    "producer": {
+      "commit": "02e02c4be328dcc597d6d90c5e14c0e231a188c1",
+      "dirty": false,
+      "tree": "74ed50bb29392761dba11d713eb44415c824880d"
+    },
+    "release_lock_sha256": "18b7e9952037795fae8cf769117bb44d9501180f3609a1673e9a4ffed14cf828",
+    "source_manifest_sha256": "0d77f7cbbb98b06b42acc1360c52768e5dc10d2a4133d22bef223f5acf22d62f",
+    "source_oracle_sha256": "d8b7a0ea80ed1510e4581908022b27fb04776e86e1c2b1fb87d5e0264f0f3499"
+  },
+  "previous_attempt": {
+    "commands": [
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "HEAD",
+          "HEAD^{tree}"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "consumer-pin",
+        "peak_rss_bytes": 5160960,
+        "wall_seconds": 0.323
+      },
+      {
+        "argv": [
+          "git",
+          "status",
+          "--porcelain"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "consumer-status",
+        "peak_rss_bytes": 7307264,
+        "wall_seconds": 0.063
+      },
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "HEAD",
+          "HEAD^{tree}"
+        ],
+        "cwd": "$PRODUCER",
+        "exit": 0,
+        "label": "producer-pin",
+        "peak_rss_bytes": 5357568,
+        "wall_seconds": 0.022
+      },
+      {
+        "argv": [
+          "git",
+          "status",
+          "--porcelain"
+        ],
+        "cwd": "$PRODUCER",
+        "exit": 0,
+        "label": "producer-status",
+        "peak_rss_bytes": 6864896,
+        "wall_seconds": 0.058
+      },
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "HEAD",
+          "HEAD^{tree}"
+        ],
+        "cwd": "$LUCI",
+        "exit": 0,
+        "label": "luci-pin",
+        "peak_rss_bytes": 5193728,
+        "wall_seconds": 0.024
+      },
+      {
+        "argv": [
+          "git",
+          "status",
+          "--porcelain"
+        ],
+        "cwd": "$LUCI",
+        "exit": 0,
+        "label": "luci-status",
+        "peak_rss_bytes": 9388032,
+        "wall_seconds": 0.238
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "version"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "codeql-version",
+        "peak_rss_bytes": 100597760,
+        "wall_seconds": 0.752
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "database",
+          "init",
+          "$FIRST_RUN/producer-run/database",
+          "--language=ucode",
+          "--search-path=$FIRST_RUN/producer-run/bundle/extractor-pack",
+          "--source-root=$FIRST_RUN/stage",
+          "--common-caches=$FIRST_RUN/producer-run/cache/database"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "database-init",
+        "peak_rss_bytes": 122486784,
+        "wall_seconds": 1.079
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "database",
+          "index-files",
+          "--language=ucode",
+          "--include=**/*",
+          "--working-dir=$FIRST_RUN/stage",
+          "--common-caches=$FIRST_RUN/producer-run/cache/database",
+          "$FIRST_RUN/producer-run/database"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "database-index",
+        "peak_rss_bytes": 119848960,
+        "wall_seconds": 4.883
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "database",
+          "finalize",
+          "$FIRST_RUN/producer-run/database",
+          "--common-caches=$FIRST_RUN/producer-run/cache/database"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "database-finalize",
+        "peak_rss_bytes": 285179904,
+        "wall_seconds": 2.935
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "resolve",
+          "queries",
+          "--format=json",
+          "$FIRST_RUN/producer-run/bundle/ql/src/codeql-suites/code-scanning.qls",
+          "--search-path=$FIRST_RUN/producer-run/bundle/extractor-pack:$FIRST_RUN/producer-run/bundle/ql/lib:$FIRST_RUN/producer-run/bundle/ql/src"
+        ],
+        "cwd": "$CONSUMER",
+        "exit": 0,
+        "label": "resolve-default-suite",
+        "peak_rss_bytes": 119111680,
+        "wall_seconds": 0.727
+      },
+      {
+        "argv": [
+          "$CODEQL",
+          "query",
+          "run",
+          "$FIRST_RUN/producer-run/bundle/ql/src/diagnostics/SuccessfullyExtractedFiles.ql",
+          "--database=$FIRST_RUN/producer-run/database",
+          "--search-path=$FIRST_RUN/producer-run/bundle/extractor-pack:$FIRST_RUN/producer-run/bundle/ql/lib:$FIRST_RUN/producer-run/bundle/ql/src",
+          "--common-caches=$FIRST_RUN/producer-run/cache/queries",
+          "--compilation-cache=$FIRST_RUN/producer-run/cache/compile",
+          "--no-default-compilation-cache",
+          "--threads=1",
+          "--ram=2048",
+          "--output=$FIRST_RUN/out/success.bqrs"
+        ],
+        "cwd": "$FIRST_RUN/producer-run/bundle",
+        "exit": 2,
+        "label": "success-query",
+        "peak_rss_bytes": 135561216,
+        "wall_seconds": 1.543
+      }
+    ],
+    "failure": "Diagnostic query exited 2 because the local projection omitted the CodeQL workspace manifest.",
+    "stderr_sha256": "fa41341183749acbb1470b381664c2106c0715f70087e1a6ff764daa8ba5f217"
+  },
+  "raw_artifacts_sha256": {
+    "commands.json": "80e60dfd86e36e258a67766339083aa325a3696bc86393ab644d5bc1ced85838",
+    "commands/errors-decode.stdout": "2c38be0a7d1935f63300ceccb92fd50f5bb76b829bcd0bac782393521a7665fc",
+    "commands/luci-include-inventory-decode.stdout": "d9febb2c3612ba6669a91cbc45d3ea7d533596b7478c75806aec7b918275c8f2",
+    "commands/success-decode.stdout": "ed34a60cc80fbc6408471965bec4cb8ca37c7caa0e5a7014412c53e68676f6b4",
+    "out/luci-include-inventory.bqrs": "00f1d1c9b0c200f8156a68995b86356c3b8e27b1a42e286bd830ed16407e9954",
+    "out/luci-include-inventory.json": "05d6d18802e6e0355d0790e960445dd261c220270ea8339e536a4ad12b5ad0bb",
+    "out/routing.json": "aae4da2b333f5e0ba507186b71ed68eeb6a3fd1e77bb94b4c10568cd667431d5",
+    "preflight.json": "234b46e478a60bd0758252252a201368814828eaa82b24925a5af235df1933e2",
+    "stage-oracle.json": "d355dd6e5a8f00889f0f929be56d35ea6baff9f79eed6827ce8057c5725ac322"
+  }
+}
